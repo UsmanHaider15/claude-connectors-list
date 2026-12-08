@@ -245,6 +245,7 @@ const readme = [
   "- **Refresh:** run [scripts/collect-directory.js](scripts/collect-directory.js) in your browser's console on claude.ai/directory/all, save the result as `collected/directory.tsv`, then `node scripts/fetch.mjs && node scripts/merge.mjs && node scripts/build.mjs` (Node 18+, no dependencies).",
   "- **Spotted something wrong or missing?** Open an issue or a pull request. Edit `data/picks.json` for the hand-picked section; everything else is generated.",
   "- Using ChatGPT too? The same idea for its plugin directory: [chatgpt-plugins-list](https://github.com/UsmanHaider15/chatgpt-plugins-list).",
+  "- Giving an agent its own inbox, phone number, browser or wallet? [tools-for-ai-agents](https://github.com/UsmanHaider15/tools-for-ai-agents) picks the connectors and plugins built for that.",
   "",
   "Not affiliated with Anthropic. Claude is a trademark of Anthropic, PBC. List content: [CC0 1.0](LICENSE).",
   "",
