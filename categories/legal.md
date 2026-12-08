@@ -1,0 +1,98 @@
+# Legal connectors for Claude
+
+92 connectors whose page on Claude's public marketplace lists **Legal**, in the directory's own order. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category)
+
+- **[Dropbox](https://claude.com/marketplace/connectors/dropbox)** — Search, organize, and take action on your Dropbox content · by Dropbox · added June 2026
+- **[Box](https://claude.com/marketplace/connectors/box)** — Search, edit and get insights on your Box content · by Box · added November 2025
+- **[Docusign](https://claude.com/marketplace/connectors/docusign)** — Intelligent, secure contract management by Docusign · by Docusign · added February 2026
+- **[Egnyte](https://claude.com/marketplace/connectors/egnyte)** — Securely search and analyze your Egnyte content · by Egnyte, Inc. · added November 2025
+- **[Legal Data Hunter](https://claude.com/marketplace/connectors/legal-data-hunter)** — Search 23M+ legal docs in 160+ jurisdictions. · by GoodLegal · added May 2026
+- **[CourtListener](https://claude.com/marketplace/connectors/courtlistener)** — Legal research across millions of court records · by Free Law Project · added May 2026
+- **[iManage Work](https://claude.com/marketplace/connectors/imanage)** — Governed knowledge. AI ready. · by iManage LLC · added May 2026
+- **[Ironclad Contracts](https://claude.com/marketplace/connectors/ironclad)** — Plain language search for faster contract answers and manage your contractual obligations · by Ironclad, Inc · added May 2026
+- **[CoCounsel Legal](https://claude.com/marketplace/connectors/cocounsel-legal)** — Thomson Reuters CoCounsel Legal, in Claude · by Thomson Reuters · added May 2026
+- **[Datasite](https://claude.com/marketplace/connectors/datasite)** — Manage your M&A data room from Claude · by Datasite · added April 2026
+- **[8am MyCase](https://claude.com/marketplace/connectors/8am-mycase)** — Connect your MyCase practice data to Claude — look up matters, contacts, tasks, time, and billing without leaving your AI workspace. · by 8am · added August 2026
+- **[Midpage Legal Research](https://claude.com/marketplace/connectors/midpage)** — Research US case law, statutes, and regulations, plus live dockets from federal and state courts. · by Midpage · added February 2026
+- **[Filevine](https://claude.com/marketplace/connectors/filevine-api)** — Connect Claude to Filevine through the Filevine API to securely access and work with Filevine data and functionality. · by Filevine · added September 2026
+- **[NetDocuments](https://claude.com/marketplace/connectors/netdocuments)** — Securely access your documents in NetDocuments · by NetDocuments · added May 2026
+- **[Arca FDA, Trials & PubMed](https://claude.com/marketplace/connectors/arca-life-sciences)** — Free biomedical research and regulatory intelligence: FDA guidance, warning letters, drug labels, device approvals & scientific literature, with original-source citations. No account needed. · by Arca · added November 2026
+- **[docsend.com](https://claude.com/marketplace/connectors/docsend-com)** — Manage data rooms, track engagement, and move deals forward with DocSend in Claude · by Dropbox DocSend · added September 2026
+- **[Clio](https://claude.com/marketplace/connectors/clio)** — Research the law, analyze dockets and develop case strategy with Clio Library and Clio Docket, with citations back to the sources. · by Themis Solutions Inc. (DBA Clio) · added October 2026
+- **[SignNow](https://claude.com/marketplace/connectors/signnow)** — Automate eSignature workflows directly from Claude · by airSlate Inc · added March 2026
+- **[Descrybe Legal Engine](https://claude.com/marketplace/connectors/descrybe)** — Ground your work in clean, structured U.S. primary law · by Descrybe · added May 2026
+- **[Harvey](https://claude.com/marketplace/connectors/harvey)** — Answer legal queries, search vaults, and research · by Harvey · added February 2026
+- **[Contract-Factory — Sociétés & SIREN](https://claude.com/marketplace/connectors/contract-factory-siren)** — Infos officielles des entreprises françaises (RNE) · by Contract-Factory · added July 2026
+- **[iubenda: Privacy policy & cookie banner](https://claude.com/marketplace/connectors/iubenda)** — GDPR and CCPA compliance: cookie consent, cookie scanner, and terms and conditions · by iubenda · added July 2026
+- **[DocuSeal](https://claude.com/marketplace/connectors/docuseal)** — Sign, send & manage documents with DocuSeal · by DocuSeal · added March 2026
+- **[Juro contracts](https://claude.com/marketplace/connectors/juro)** — Query & work with contracts effortlessly throughout the lifecycle to agree contracts faster. · by Juro · added August 2026
+- **[Trellis](https://claude.com/marketplace/connectors/trellis)** — Claude for Trial Court Litigators · by Trellis · added May 2026
+- **[Airwallex](https://claude.com/marketplace/connectors/airwallex-c8725a)** — Manage global finances · by Airwallex · added September 2026
+- **[SuperLawyer](https://claude.com/marketplace/connectors/superlawyer)** — Answer Korean law questions, analyze case documents, and browse your cases · by Law&Company · added September 2026
+- **[SpotDraft](https://claude.com/marketplace/connectors/spotdraft)** — Search, review, and manage contracts from your SpotDraft workspace, right inside Claude. · by SpotDraft · added August 2026
+- **[GleanMark](https://claude.com/marketplace/connectors/gleanmark)** — Live USPTO trademark search, conflict screening, and TTAB and office-action research across 14M records. · by GleanMark · added September 2026
+- **[Lawve AI](https://claude.com/marketplace/connectors/lawve-ai)** — Discover expert-written skills for legal work · by Lawve AI · added May 2026
+- **[Ideals](https://claude.com/marketplace/connectors/vdr-ideals)** — Search, manage, and update your Ideals project from Claude · by Ideals · added July 2026
+- **[Everlaw](https://claude.com/marketplace/connectors/everlaw)** — Search and explore your Everlaw database in Claude. · by Everlaw · added May 2026
+- **[Lawstronaut](https://claude.com/marketplace/connectors/lawstronaut)** — 52+ million verified legal records, sourced directly from official authorities. · by Lawstronaut · added July 2026
+- **[Papermark](https://claude.com/marketplace/connectors/papermark)** — Manage your data rooms and tracked documents from Claude · by Papermark · added August 2026
+- **[Loopio](https://claude.com/marketplace/connectors/loopio)** — Search approved response content, answer entire RFPs, and manage projects effortlessly. · by Loopio · added October 2026
+- **[Vasara](https://claude.com/marketplace/connectors/vasara)** — Search case law and legislation across Lithuania and the EU, with verifiable citations. · by Vasara · added July 2026
+- **[Legal Brain Agent](https://claude.com/marketplace/connectors/legal-brain-agent)** — 日本最大級の法律データベースを基盤にした、法務特化AIエージェント · by Bengo4.com, Inc.
+- **[LawVu](https://claude.com/marketplace/connectors/lawvu)** — Operating system for in-house legal teams · by LawVu Limited · added July 2026
+- **[Relativity](https://claude.com/marketplace/connectors/relativity)** — Organize Data. Discover the Truth. Act on It. · by Relativity · added May 2026
+- **[LegalZoom](https://claude.com/marketplace/connectors/legalzoom)** — Attorney guidance & tools for business & personal needs · by LegalZoom · added February 2026
+- **[LOIS](https://claude.com/marketplace/connectors/lois)** — Ask questions about your Filevine matter documents and get answers grounded in them. · by Filevine · added October 2026
+- **[Legora](https://claude.com/marketplace/connectors/legora)** — Ask legal questions and get grounded answers with citations. · by Legora · added September 2026
+- **[Paxton Legal Research](https://claude.com/marketplace/connectors/paxton-legal-research)** — Research U.S. law in Claude—with citations you can open and verify. · by Paxton · added September 2026
+- **[Haloo Trademark Clearance](https://claude.com/marketplace/connectors/haloo-trademark-clearance)** — Full trademark clearance search, direct in Claude. · by Haloo Inc · added June 2026
+- **[Courtroom5](https://claude.com/marketplace/connectors/courtroom5)** — Civil legal guidance for self-represented litigants · by Courtroom5 · added May 2026
+- **[Bloomberg Law](https://claude.com/marketplace/connectors/bloomberg-law)** — Legal intelligence powered by Bloomberg AI · by Bloomberg Industry Group · added July 2026
+- **[RIA Sign](https://claude.com/marketplace/connectors/ria-sign)** — Electronic document signing via WhatsApp · by RIA · added September 2026
+- **[General Legal](https://claude.com/marketplace/connectors/general-legal)** — Submit contracts for attorney review, answer their questions, and get redlined documents back — without leaving Claude. · by General Legal · added August 2026
+- **[Rocket Lawyer](https://claude.com/marketplace/connectors/rocketlawyer)** — Attorney access for contract reviews & legal protection · by Rocket Lawyer, Inc. · added September 2026
+- **[Lightbringer](https://claude.com/marketplace/connectors/lightbringer)** — Patent and invention management for your AI assistant — search your portfolio, draft, validate and submit inventions, and collaborate on patent reviews without leaving the chat. · by Lightbringer · added June 2026
+- **[Intralinks DealCentre AI](https://claude.com/marketplace/connectors/intralinks-dealcentre-ai)** — AI-powered access to DealCentre AI data rooms for M&A due diligence · by SS&C Intralinks · added September 2026
+- **[Jus AI by Jus Mundi (Light Mode)](https://claude.com/marketplace/connectors/jus-mundi)** — AI-powered global arbitration intelligence · by Jus Mundi
+- **[Brightflag](https://claude.com/marketplace/connectors/brightflag)** — Connect to Brightflag to interact with matter, vendor and spend data within Claude. · by Brightflag · added August 2026
+- **[IP Author](https://claude.com/marketplace/connectors/ip-author)** — Patent search and analysis · by IP Author, Inc. · added August 2026
+- **[HighQ](https://claude.com/marketplace/connectors/tr-highq)** — Securely search your HighQ matter data · by Thomson Reuters Holdings Inc. · added October 2026
+- **[InfoTrack](https://claude.com/marketplace/connectors/infotrack)** — Australian legal, property and compliance searches · by InfoTrack Australia · added August 2026
+- **[Aptus.AI - NextOS](https://claude.com/marketplace/connectors/aptus-ai-nextos)** — Aptus.AI NextOS in your assistant: what a law, regulation or court ruling provides on your point, with quotations and links to the full text on Aptus.AI. · by Aptus.AI · added October 2026
+- **[Chamelio](https://claude.com/marketplace/connectors/chamelio)** — Search contracts, track and start legal workflows, and ask Chamelio's AI legal agent. · by Chamelio · added October 2026
+- **[PaperOffice](https://claude.com/marketplace/connectors/paperoffice)** — Built for companies. Ready for AI agents. The headless DMS for Claude: search, read, extract, approve, send for signing and archive documents in your own account, with your permissions. · by PaperOffice · added September 2026
+- **[Signeasy](https://claude.com/marketplace/connectors/signeasy)** — Track contract status, activity, and signers · by Signeasy · added July 2026
+- **[Solve Intelligence](https://claude.com/marketplace/connectors/solve-intelligence)** — Search, draft, and chart patents · by Solve Intelligence · added May 2026
+- **[Patlytics](https://claude.com/marketplace/connectors/patlytics)** — Prior art, claims, and portfolio search · by Patlytics · added July 2026
+- **[CiteLLM](https://claude.com/marketplace/connectors/citellm)** — The verification layer for answers from your PDFs · by Superdocs · added October 2026
+- **[Ivo](https://claude.com/marketplace/connectors/ivo)** — Explore your contracts, ask questions with supporting evidence, and build renewal calendars with Ivo. · by Ivo · added October 2026
+- **[neimo.](https://claude.com/marketplace/connectors/neimo)** — Answer any kids' privacy or age-assurance question for 200+ markets, with the law cited. · by k-ID · added August 2026
+- **[LawY](https://claude.com/marketplace/connectors/lawy)** — Efficiently work with your legal matters and documents from within Claude. · by LawY · added October 2026
+- **[LinkSquares](https://claude.com/marketplace/connectors/linksquares)** — Automate legal intake and contract intelligence — create agreements, manage legal requests, and search your contract data directly from Claude. · by LinkSquares, Inc. · added August 2026
+- **[PointOne](https://claude.com/marketplace/connectors/pointone)** — Timekeeping and firm intelligence · by PointOne Technologies Inc. · added August 2026
+- **[Revax](https://claude.com/marketplace/connectors/revax)** — MCP for Revax's tax research platform with cited answers across 30+ juristictions. · by Revax Technologies Limited · added August 2026
+- **[Litera](https://claude.com/marketplace/connectors/litera)** — Compare documents with a legal-grade redline and search your firm’s clients, matters, relationships, finances, and experience, all inside Claude. · by Litera · added November 2026
+- **[Lloyd by The L Suite](https://claude.com/marketplace/connectors/lloyd)** — Inhouse counsel insights for members of The L Suite · by The L Suite · added May 2026
+- **[Clerq MCP](https://claude.com/marketplace/connectors/clerq-mcp)** — AI-powered patent retrieval and analysis capabilities · by Clerq · added October 2026
+- **[CREparser Lease Abstraction](https://claude.com/marketplace/connectors/creparser-lease-abstraction)** — Abstract commercial real estate leases into key terms, rent schedules, critical dates and risk flags, with every term linked to its highlighted clause in the PDF. · by Superdocs · added October 2026
+- **[Smarter Drafter](https://claude.com/marketplace/connectors/smarter-drafter)** — Draft client-ready legal documents from your firm's approved templates, inside Claude. · by Tensis · added July 2026
+- **[Mary](https://claude.com/marketplace/connectors/mary)** — Organise, extract, draft, and verify the facts of your matter · by Mary · added July 2026
+- **[spArxx.io \| Zero-Knowledge Blockchain Timestamping](https://claude.com/marketplace/connectors/sparxx-io)** — Prove you made it first. Timestamp your creative work on the blockchain via Claude or any MCP-enabled AI agent. · by spArxx.io · added September 2026
+- **[Kolena](https://claude.com/marketplace/connectors/kolena)** — Codify document workflows. Run them on everything. Act on what they find · by Kolena · added October 2026
+- **[CREparser Deal Review](https://claude.com/marketplace/connectors/creparser-deal-review)** — Cited reviews of rent rolls, T12s, OMs, loans and leases · by Superdocs · added October 2026
+- **[Definely](https://claude.com/marketplace/connectors/definely)** — Structured contract review tools for legal teams · by Definely · added May 2026
+- **[Aurora](https://claude.com/marketplace/connectors/aurora)** — Search your Consilio matters, docs, and more. · by Consilio, LLC · added May 2026
+- **[Sandstone](https://claude.com/marketplace/connectors/sandstone)** — Find and manage legal requests · by Sandstone · added September 2026
+- **[Epiq Discover](https://claude.com/marketplace/connectors/epiq-discover)** — Tools for the Epiq Discover eDiscovery platform. · by Epiq · added October 2026
+- **[Ex Parte](https://claude.com/marketplace/connectors/ex-parte)** — For Ex Parte Enterprise users: research U.S. patent litigation, explore legal profiles, and read existing reports and available source documents in Claude. · by ExParte Inc · added October 2026
+- **[Legistry](https://claude.com/marketplace/connectors/legistry)** — Gründung, Buchführung und Jahresabschluss für GmbH und UG: Buchungen und Belege nachschlagen, Rechnungen schreiben und Meldungen an Finanzamt und Gewerbeamt vorbereiten. · by Legistry GmbH · added October 2026
+- **[BoardWise](https://claude.com/marketplace/connectors/boardwise)** — Calm board-defense guidance for licensed pros. · by BoardWise · added May 2026
+- **[Ceviche](https://claude.com/marketplace/connectors/ceviche)** — Ask questions about your fund's bills, approvals and allocations in Ceviche. Read-only. · by Ceviche · added October 2026
+- **[Epiq AI](https://claude.com/marketplace/connectors/epiq-ai)** — Accelerate fact research in legal and compliance matters in Epiq AI · by Epiq · added October 2026
+- **[Rockhopper](https://claude.com/marketplace/connectors/rockhopper)** — The audit trail and governance layer for every file your team and your AI touch. · by Rockhopper Inc. · added July 2026
+- **[Mitratech Legal](https://claude.com/marketplace/connectors/mitratech-legal)** — Work with your Mitratech TeamConnect matters, invoices, approvals and records in Claude, powered by ARIES™. · by Mitratech · added November 2026
+- **[Revalidata Contracts](https://claude.com/marketplace/connectors/prism-mcp)** — Revalidata – Contract Deadline Reader · by Built AI, Inc. · added September 2026
+- **[Epiq Access](https://claude.com/marketplace/connectors/epiq-access)** — Secure, identity-aware access to the Epiq Access platform · by Epiq · added October 2026
+- **[TopCounsel by The L Suite](https://claude.com/marketplace/connectors/topcounsel)** — Outside Counsel recommendations from Inhouse Counsel · by The L Suite · added May 2026

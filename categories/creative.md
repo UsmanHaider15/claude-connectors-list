@@ -1,0 +1,79 @@
+# Creative connectors for Claude
+
+73 connectors whose page on Claude's public marketplace lists **Creative**, in the directory's own order. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category)
+
+- **[Canva](https://claude.com/marketplace/connectors/canva)** — Search, create, autofill, and export Canva designs · by Canva · added November 2025
+- **[Figma](https://claude.com/marketplace/connectors/figma)** — Generate diagrams and better code from Figma context · by Figma · added November 2025
+- **[ElevenLabs](https://claude.com/marketplace/connectors/elevenlabs)** — Manage your ElevenAgents voice agents in your chat · by ElevenLabs · added July 2026
+- **[vidIQ](https://claude.com/marketplace/connectors/vidiq)** — Research and create for YouTube, Instagram & TikTok · by vidIQ · added August 2026
+- **[Dropbox](https://claude.com/marketplace/connectors/dropbox)** — Search, organize, and take action on your Dropbox content · by Dropbox · added June 2026
+- **[Adobe](https://claude.com/marketplace/connectors/adobe-creativity)** — Design, combine, and edit with Adobe pro tools · by Adobe Inc. · added April 2026
+- **[monday.com](https://claude.com/marketplace/connectors/monday)** — monday.com project management & CRM for projects, tasks, portfolios, boards, workflows, milestones, dependencies, forms, dashboards, cross-project portfolio status, and critical paths. · by monday.com · added November 2025
+- **[Miro](https://claude.com/marketplace/connectors/miro)** — Access and create new content on Miro boards · by Miro · added February 2026
+- **[HyperFrames by HeyGen](https://claude.com/marketplace/connectors/hyperframes)** — Build animated slides and motion graphics with HTML · by HeyGen Technologies · added June 2026
+- **[Wix](https://claude.com/marketplace/connectors/wix)** — Create a website or online store, get a domain, and manage it all on Wix · by Wix · added January 2026
+- **[Mobbin](https://claude.com/marketplace/connectors/mobbin)** — Find UI & UX design references · by Mobbin · added June 2026
+- **[WordPress](https://claude.com/marketplace/connectors/wordpress-com)** — Build & publish with WordPress · by Automattic (WordPress.com) · added January 2026
+- **[Webflow](https://claude.com/marketplace/connectors/webflow)** — Design pages, manage CMS content, add motion, analyze traffic, and launch the whole site, all from a prompt and all inside the permissions your workspace already has. · by Webflow · added January 2026
+- **[Picsart Media Studio](https://claude.com/marketplace/connectors/picsart-media-studio)** — Turn your clips and photos into finished videos · by PicsArt, Inc. · added September 2026
+- **[Trimble SketchUp](https://claude.com/marketplace/connectors/sketchup)** — Create and iterate 3D models for use in SketchUp · by Trimble SketchUp · added April 2026
+- **[Framer](https://claude.com/marketplace/connectors/framer)** — Design, update, and publish websites with Framer · by Framer · added October 2026
+- **[Descript](https://claude.com/marketplace/connectors/descript)** — Import, edit, or create video with prompts · by Descript · added May 2026
+- **[Unsplash](https://claude.com/marketplace/connectors/unsplash)** — Find and use free HD images · by Unsplash · added July 2026
+- **[Cardboard](https://claude.com/marketplace/connectors/cardboard)** — Edit videos in minutes: upload clips, cut, add titles, preview and export in chat · by Cardboard · added October 2026
+- **[Floot](https://claude.com/marketplace/connectors/floot-mcp-updated)** — Build and host websites and mobile apps using your own Claude subscription. · by Floot · added July 2026
+- **[Evernote](https://claude.com/marketplace/connectors/evernote)** — Connect Evernote to search, edit, and organize your notes, create new ones, and bring your knowledge into every conversation. · by Evernote · added August 2026
+- **[Mermaid Chart](https://claude.com/marketplace/connectors/mermaid-chart)** — Validates Mermaid syntax, renders diagrams as high-quality SVG, and displays them instantly in an interactive UI where users can preview, zoom, and iterate in real time. · by Mermaid Chart Inc · added November 2025
+- **[beehiiv](https://claude.com/marketplace/connectors/beehiiv)** — Connect your beehiiv workspace to draft, design, analyze, and more. · by beehiiv · added August 2026
+- **[Autodesk Product Help](https://claude.com/marketplace/connectors/autodesk-product-help)** — Securely access Autodesk's help documentation · by Autodesk, Inc. · added April 2026
+- **[Orshot](https://claude.com/marketplace/connectors/orshot)** — Automate Videos, PDFs and Images from templates for marketing, post to social platforms, and track and grow engagement · by Orshot · added August 2026
+- **[Stewdio](https://claude.com/marketplace/connectors/stewdio)** — Create motion graphics, brand assets, and animations by describing them to Claude, then refine them in Stewdio's visual editor. · by Cekura, Inc. · added October 2026
+- **[Whimsical](https://claude.com/marketplace/connectors/whimsical)** — Create flowcharts, mindmaps, wireframes and diagrams · by Whimsical · added May 2026
+- **[Moda - Slides and Designs](https://claude.com/marketplace/connectors/moda)** — Fully editable PowerPoints, Meta ads, motion graphics & social. · by Moda · added August 2026
+- **[Tella](https://claude.com/marketplace/connectors/tella)** — Edit, polish, and publish your Tella videos by chatting with Claude. · by Tella · added August 2026
+- **[Kajabi](https://claude.com/marketplace/connectors/kajabi)** — Build and grow your Kajabi business with Claude · by Kajabi · added August 2026
+- **[Riverside](https://claude.com/marketplace/connectors/riverside)** — Prep, edit, clip, and publish your videos and podcasts · by Riverside · added August 2026
+- **[Pitch](https://claude.com/marketplace/connectors/pitch)** — Create, edit, and share presentations, then see who engaged with them · by Pitch · added September 2026
+- **[VideoDB](https://claude.com/marketplace/connectors/videodb)** — Watch, search and edit videos with Claude. Find moments by what’s said or shown, then turn them into shareable clips. · by VideoDB · added September 2026
+- **[Menti](https://claude.com/marketplace/connectors/menti)** — Make Mentimeter presentations · by Mentimeter · added September 2026
+- **[Motion](https://claude.com/marketplace/connectors/motion-so)** — Browse existing Motion chats, messages, job status, and saved exports. · by Mosaic · added June 2026
+- **[Lena](https://claude.com/marketplace/connectors/extuitive)** — Bulk-upload ad creative and build campaigns from your AI agent. Every ad lands paused, ready to review. · by Extuitive, Inc. · added September 2026
+- **[Shutterstock](https://claude.com/marketplace/connectors/shutterstock)** — Spark ideas with Shutterstock · by Shutterstock · added June 2026
+- **[Brandfetch](https://claude.com/marketplace/connectors/brandfetch)** — Make everything Claude creates on-brand · by Brandfetch · added June 2026
+- **[Bubble](https://claude.com/marketplace/connectors/bubble-mcp)** — Build visually editable no-code apps · by Bubble · added October 2026
+- **[Splice](https://claude.com/marketplace/connectors/splice)** — Search Splice's sounds catalog, build stacks & more! · by Splice · added April 2026
+- **[tldraw](https://claude.com/marketplace/connectors/tldraw)** — Let Claude sketch, draw, and diagram with you · by tldraw · added March 2026
+- **[Contentful MCP](https://claude.com/marketplace/connectors/contentful-mcp)** — Manage your content from Claude. · by Contentful Inc. · added July 2026
+- **[Loops](https://claude.com/marketplace/connectors/loops)** — Run Loops with Claude · by Loops · added August 2026
+- **[Macaly Cloud](https://claude.com/marketplace/connectors/macaly-cloud)** — Claude writes the code, Macaly runs it - a git repo, cloud sandbox, database, live preview and production hosting for the apps you build in chat. · by Macaly · added August 2026
+- **[Wonder](https://claude.com/marketplace/connectors/wonder)** — Create and edit designs with Claude on a canvas where every design is real code. · by Aquila Labs, Inc · added August 2026
+- **[Frontify](https://claude.com/marketplace/connectors/frontify)** — Access your brand guidelines, assets and creative templates · by Frontify · added July 2026
+- **[Articulate](https://claude.com/marketplace/connectors/articulate)** — Build interactive training right from Claude · by Articulate · added July 2026
+- **[Fourthwall](https://claude.com/marketplace/connectors/fourthwall)** — Make custom merch & streetwear · by Fourthwall · added July 2026
+- **[Jitter](https://claude.com/marketplace/connectors/jitter)** — Turn your ideas and context into on-brand motion videos, fully editable in Jitter. · by Jitter · added October 2026
+- **[Getty Images](https://claude.com/marketplace/connectors/getty-images)** — Search, license, and use premium visuals with ease. · by Getty Images · added August 2026
+- **[Beautiful.ai MCP](https://claude.com/marketplace/connectors/beautiful-ai-v2)** — Build and edit presentations · by Beautiful.ai · added November 2026
+- **[Subframe](https://claude.com/marketplace/connectors/subframe)** — Design and edit UI in Subframe with the design canvas in chat · by Subframe · added October 2026
+- **[Viberate music data](https://claude.com/marketplace/connectors/viberate)** — Music industry data inside Claude — artists, tracks, festivals, charts. · by Viberate · added July 2026
+- **[Restream](https://claude.com/marketplace/connectors/restream)** — Create and manage live streams on 30+ destinations · by Restream · added June 2026
+- **[Send](https://claude.com/marketplace/connectors/send)** — Create HTML in Claude. Share it with Send. · by Send · added April 2026
+- **[Spacefast](https://claude.com/marketplace/connectors/spacefast)** — Build and share your AI work · by Automattic Inc. · added September 2026
+- **[Brightdeck](https://claude.com/marketplace/connectors/brightdeck-ai)** — Create presentations and slides, compatible with PowerPoint · by Brightdeck · added August 2026
+- **[Website Generator by B12](https://claude.com/marketplace/connectors/website-generator-by-b12)** — Build a website or web app in minutes! Generate, design, write code, and create copy for your website. Powered by B12. Contact: hello@b12.io · by B12 · added July 2026
+- **[WeInc](https://claude.com/marketplace/connectors/weinc)** — Make and publish a real website from your Claude chat, with your own domain, a contact form, online booking and changes by chat. · by WeInc · added October 2026
+- **[WeTransfer](https://claude.com/marketplace/connectors/wetransfer)** — Send files from your chat via WeTransfer — get a shareable link or email them to recipients, using your own WeTransfer account. · by WeTransfer · added July 2026
+- **[Smartling](https://claude.com/marketplace/connectors/smartling)** — Translate content and manage Smartling projects, jobs, and quality issues directly from your AI assistant. · by Smartling, Inc. · added August 2026
+- **[Migma](https://claude.com/marketplace/connectors/migma)** — Run your entire email marketing from Claude. Migma designs on-brand campaigns, sends when you approve, and gets better with every send. · by Migma · added August 2026
+- **[Copy Any Design by WeInc](https://claude.com/marketplace/connectors/weinc-copy-any-design)** — Share a link or a screenshot of a site you like and get your own live website in that design, with your name and words. A preview link in under a minute; going live is free. · by WeInc · Trending · added November 2026
+- **[Flipsnack](https://claude.com/marketplace/connectors/flipsnack)** — Find, create, update, share, embed, and get analytics for the flipbooks in your Flipsnack account. · by Flipsnack · added October 2026
+- **[Instant Website by WeInc](https://claude.com/marketplace/connectors/weinc-instant-website)** — Say "make me a website" and see a real one in about a second. Say yes and it is live on its own link within seconds, with a contact form that reaches you. · by WeInc · added November 2026
+- **[Helena by Enrich Labs](https://claude.com/marketplace/connectors/helena-by-enrich-labs)** — Your AI marketer for paid ads, SEO, email, social, and analytics · by Enrich Labs · added July 2026
+- **[Docfarm](https://claude.com/marketplace/connectors/docfarm)** — Host, share, track and collaborate on anything you build with AI · by Docfarm · added July 2026
+- **[Perspective AI](https://claude.com/marketplace/connectors/perspective-ai)** — An AI Concierge that turns forms into conversations · by Perspective AI · added June 2026
+- **[Merch Maker](https://claude.com/marketplace/connectors/merch-maker)** — Turn an idea into merch · by Merch Maker · added November 2026
+- **[Claude Motion to Mirage](https://claude.com/marketplace/connectors/claude-motion-to-mirage)** — Import a Claude Motion video into Mirage · by Mirage · added October 2026
+- **[Print.com](https://claude.com/marketplace/connectors/printdotcom)** — Get inspired,configure and price print products from our full catalogue and manage Print.com orders without leaving Claude. · by Print.com · added July 2026
+- **[spArxx.io \| Zero-Knowledge Blockchain Timestamping](https://claude.com/marketplace/connectors/sparxx-io)** — Prove you made it first. Timestamp your creative work on the blockchain via Claude or any MCP-enabled AI agent. · by spArxx.io · added September 2026
+- **[Productised](https://claude.com/marketplace/connectors/productised)** — AI-Powered Inbound for Claude · by Productised · added June 2026

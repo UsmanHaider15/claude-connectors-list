@@ -1,0 +1,62 @@
+{
+  "checked": "2026-12-08",
+  "groups": [
+    {
+      "title": "Email and calendar",
+      "items": [
+        { "slug": "gmail", "note": "Searches your inbox, reads whole threads and drafts replies. Good for catching up on long email chains." },
+        { "slug": "google-calendar", "note": "Checks your availability, finds free slots, creates and updates events and answers invitations." },
+        { "slug": "microsoft-365", "note": "SharePoint, OneDrive, Outlook and Teams in one connector. Free, Pro, Max and Ultra plans can connect a work, school or personal Outlook.com account; Team and Enterprise take work or school accounts only." },
+        { "slug": "calendly", "note": "Creates event types, shares booking links, adjusts availability, and finds meeting recaps and transcripts." }
+      ]
+    },
+    {
+      "title": "Files and notes",
+      "items": [
+        { "slug": "google-drive", "note": "Finds files even when you forget the name, reads Docs, Sheets, Slides and PDFs, and uploads files." },
+        { "slug": "notion", "note": "Searches your workspace, creates and updates pages, and saves work back to Notion." }
+      ]
+    },
+    {
+      "title": "Team chat, projects and customers",
+      "items": [
+        { "slug": "slack", "note": "Searches messages, channels and threads, sends messages and creates canvases. Read anything addressed to a person before it goes out." },
+        { "slug": "asana", "note": "Searches, creates, updates and tracks tasks, projects and goals." },
+        { "slug": "linear", "note": "Creates and updates issues, tracks progress and plans cycles. For software teams." },
+        { "slug": "hubspot", "note": "Searches and updates contacts, companies, deals and tickets, and reports on campaigns." }
+      ]
+    },
+    {
+      "title": "Design and research",
+      "items": [
+        { "slug": "canva", "note": "Browses, summarizes, autofills and generates Canva designs." },
+        { "slug": "figma", "note": "Pulls design context from Figma files and turns selected frames into code." },
+        { "slug": "pubmed", "note": "Searches biomedical papers and abstracts, with full text where PubMed Central has it." },
+        { "slug": "firecrawl", "note": "Searches the web and extracts clean content from pages and documents." }
+      ]
+    },
+    {
+      "title": "Payments and automation",
+      "items": [
+        { "slug": "stripe", "note": "Works with the Stripe API and searches Stripe's docs. Some tools can change your account, so read what Claude proposes before you allow it." },
+        { "slug": "zapier", "note": "Reaches 10k+ apps through Zapier: one-off actions from chat, or automations that keep running after the chat ends." }
+      ]
+    },
+    {
+      "title": "Websites",
+      "items": [
+        { "slug": "webflow", "note": "Designs pages, manages CMS content and publishes, inside your Webflow workspace's permissions. For sites already on Webflow." },
+        { "slug": "wix", "note": "Builds a site from a prompt or hosts one you built elsewhere, then runs products, payments, appointments and events from the chat." },
+        { "slug": "wordpress-com", "note": "Builds a WordPress.com site from a description, or refines one you have: pages, menus, domain, traffic and design." },
+        {
+          "name": "Sitelas",
+          "maker": "Sitelas",
+          "url": "https://claude.ai/directory/connectors/sitelas",
+          "description": "The website builder for AI agents",
+          "note": "**Disclosure: I build this one.** Builds a site from a template, shows a private preview and publishes when you say so; afterwards it edits the site and reads its contact-form messages from the same chat. No cart or bookings, so Wix suits stores better. In the Community tier of Claude's directory, so it has no public marketplace page.",
+          "more": "https://sitelas.com/claude?utm_source=github&utm_medium=list&utm_campaign=claude-connectors-list"
+        }
+      ]
+    }
+  ]
+}

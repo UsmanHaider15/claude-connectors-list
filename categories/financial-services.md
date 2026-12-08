@@ -1,0 +1,235 @@
+# Financial services connectors for Claude
+
+229 connectors whose page on Claude's public marketplace lists **Financial services**, in the directory's own order. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category)
+
+- **[Zapier](https://claude.com/marketplace/connectors/zapier)** — Automate workflows across 10k+ apps. Run one-off actions or build automations with triggers and actions for Facebook Lead Ads, Typeform, LinkedIn, Instagram, YouTube, Google Ads, Telegram, webhooks. · by Zapier · added November 2025
+- **[Stripe](https://claude.com/marketplace/connectors/stripe)** — Payment processing and financial infrastructure tools · by Stripe · added November 2025
+- **[\[Retiring\] Intuit QuickBooks](https://claude.com/marketplace/connectors/quickbooks)** — Retiring January 2027. Send QuickBooks invoices, estimates, payment links; get reports, bills, customers, leads, payroll, benchmarks and loans. Move to Intuit QuickBooks to keep working in Claude. · by Intuit QuickBooks · added March 2026
+- **[Xero](https://claude.com/marketplace/connectors/xero)** — Access your Xero financials from any conversation · by Xero Limited · added April 2026
+- **[Interactive Brokers (IBKR)](https://claude.com/marketplace/connectors/interactive-brokers)** — Trade, invest, analyze, and manage global markets · by Interactive Brokers · added May 2026
+- **[NetSuite](https://claude.com/marketplace/connectors/oracle-netsuite)** — Connect Claude to NetSuite data for analysis & insights · by Oracle NetSuite · added November 2025
+- **[Alpha Vantage MCP Server](https://claude.com/marketplace/connectors/alpha-vantage)** — Stock market data: stocks, options, fundamentals, earnings, SEC filings, indices, news, exchange rates, commodities, and other trading signals to power your quantitative finance workflow · by Alpha Vantage Inc · added June 2026
+- **[Intuit QuickBooks](https://claude.com/marketplace/connectors/intuit-quickbooks-labs)** — Categorize bank transactions, reconcile accounts, send invoices, and run reports with QuickBooks in Claude. · by Intuit QuickBooks · added October 2026
+- **[FMP](https://claude.com/marketplace/connectors/fmp)** — Comprehensive financial market data · by Financial Modeling Prep · added May 2026
+- **[Zoho Books](https://claude.com/marketplace/connectors/zoho-books)** — Zoho Books MCP for Smart Finance Ops · by Zoho · added March 2026
+- **[Ramp](https://claude.com/marketplace/connectors/ramp)** — Analyze spend and handle expenses, bills and approvals in Ramp · by Ramp · added November 2025
+- **[Square](https://claude.com/marketplace/connectors/square)** — Search and manage transaction, merchant, and payment data · by Square, Inc. · added November 2025
+- **[Egnyte](https://claude.com/marketplace/connectors/egnyte)** — Securely search and analyze your Egnyte content · by Egnyte, Inc. · added November 2025
+- **[Twelve Data](https://claude.com/marketplace/connectors/twelvedata)** — Real-time prices, 100+ technical indicators, and fundamentals for stocks, forex, crypto, and ETFs — ask in plain English, no API knowledge needed. · by Twelve Data · added June 2026
+- **[Bigdata.com](https://claude.com/marketplace/connectors/bigdata)** — Financial news, SEC filings, earnings call transcripts, fundamentals, sentiment, market data and stock research for AI, with every answer cited. The sources that move markets. · by RavenPack · added February 2026
+- **[Qonto](https://claude.com/marketplace/connectors/qonto)** — Manage your Qonto business finances from Claude · by Qonto · added June 2026
+- **[CoinGecko](https://claude.com/marketplace/connectors/coingecko)** — Live crypto prices, charts, trends, and sector rankings, powered by CoinGecko. · by Gecko Labs Pte Ltd · added July 2026
+- **[Era Context](https://claude.com/marketplace/connectors/era-context)** — Manage your personal finances using Claude · by Tinwell Labs Inc, DBA Era · added May 2026
+- **[Crypto.com](https://claude.com/marketplace/connectors/crypto-com)** — Real time prices, orders, charts, and more for crypto · by Crypto.com · added January 2026
+- **[Gusto](https://claude.com/marketplace/connectors/gusto)** — Query and analyze your Gusto data · by Gusto · added February 2026
+- **[Mercury](https://claude.com/marketplace/connectors/mercury)** — Understand your finances, organize/categorize transactions, and set up payments and transfers for approval in Mercury. · by Mercury · added January 2026
+- **[PitchBook Premium](https://claude.com/marketplace/connectors/pitchbook)** — PitchBook data, embedded in the way you work. · by PitchBook · added November 2025
+- **[Pennylane](https://claude.com/marketplace/connectors/pennylane-mcp)** — Ask Claude about your Pennylane data: invoices, bank transactions, ledger, financial statements and VAT, read-only. · by Pennylane · added October 2026
+- **[PayPal](https://claude.com/marketplace/connectors/paypal)** — Access PayPal payments platform · by PayPal · added November 2025
+- **[AnythingMCP](https://claude.com/marketplace/connectors/anythingmcp)** — Connect Claude to SAP, weclapp, DATEV, Odoo, Etsy, Shopware, Billbee, Sendcloud, Deutsche Bahn, Telegram, Bundesbank & 180+ business APIs — or turn any REST, SOAP, GraphQL or SQL API into MCP tools. · by helpcode.ai · added September 2026
+- **[Financial Datasets](https://claude.com/marketplace/connectors/financial-datasets)** — Access stock market data · by Financial Datasets, Inc. · added September 2026
+- **[Affinity](https://claude.com/marketplace/connectors/affinity)** — Search, update, and prep deals without switching tabs. · by Affinity · added June 2026
+- **[Carta](https://claude.com/marketplace/connectors/carta)** — The connected ERP for private capital · by Carta · added May 2026
+- **[Meridian Connector for QuickBooks](https://claude.com/marketplace/connectors/meridian-connector-for-quickbooks)** — Make changes to QuickBooks Online from within Claude. · by Pilot.com, Inc. · added July 2026
+- **[PocketSmith Complete Access](https://claude.com/marketplace/connectors/pocketsmith-complete-access)** — Search and categorise transactions, track your budgets and analyse spending trends, forecast your net worth and monitor your cashflow! Work with your live PocketSmith data in plain language. · by PocketSmith Ltd · added August 2026
+- **[etoro](https://claude.com/marketplace/connectors/etoro-connector)** — etoro. Where Our Collective Intelligence Meets Your Claude · by etoro · added August 2026
+- **[Quartr](https://claude.com/marketplace/connectors/quartr)** — Financial data and AI infrastructure for company research. · by Quartr · added March 2026
+- **[Webull](https://claude.com/marketplace/connectors/webull)** — Your Global Multi-Asset Trading & Analysis Powerhouse · by Webull · added July 2026
+- **[CoinMarketCap](https://claude.com/marketplace/connectors/coinmarketcap)** — Real-time crypto market and on-chain data analysis · by CoinMarketCap · added September 2026
+- **[Pinegap](https://claude.com/marketplace/connectors/pinegap)** — AI-powered Equity Research Platform · by PineGap · added June 2026
+- **[Bling MCP](https://claude.com/marketplace/connectors/bling-mcp)** — Access and manage your Bling directly in Claude. · by Bling · added September 2026
+- **[S&P - Deterministic Retrieval](https://claude.com/marketplace/connectors/s-p-global)** — Deterministic access to S&P Global data · by S&P Global · added November 2025
+- **[Brex](https://claude.com/marketplace/connectors/brex)** — Intelligent finance automation · by Brex · added March 2026
+- **[FactSet AI-Ready Data](https://claude.com/marketplace/connectors/factset)** — Access institutional-quality financial data and analytics · by FactSet Research Systems · added February 2026
+- **[Intuit Credit Karma](https://claude.com/marketplace/connectors/intuit-credit-karma)** — Credit score factors & insights · by Intuit Credit Karma · added March 2026
+- **[Expensify](https://claude.com/marketplace/connectors/expensify)** — Search and analyze your Expensify data · by Expensify, Inc. · added July 2026
+- **[Deel](https://claude.com/marketplace/connectors/deel)** — Manage your global workforce, right in Claude. · by Deel
+- **[TEXT TO QUANT](https://claude.com/marketplace/connectors/texttoquant)** — Backtest trading strategies written in plain English on real market data, with graded, honesty flagged reports. · by Spekule · added September 2026
+- **[Amazon Selling Partner](https://claude.com/marketplace/connectors/amazon-selling-partner)** — Amazon Selling Partner MCP · by Amazon · added September 2026
+- **[BILL](https://claude.com/marketplace/connectors/bill)** — Finance answers, where you are · by BILL · added September 2026
+- **[Gemini](https://claude.com/marketplace/connectors/gemini-mcp)** — Connect AI assistants to live crypto markets, prediction markets, your trading accounts, all through our secure read-only plugin · by Gemini Space Station, LLC · added August 2026
+- **[Belvo MCP](https://claude.com/marketplace/connectors/belvo)** — Understand your finances on your own terms · by Belvo · added October 2026
+- **[Zip](https://claude.com/marketplace/connectors/zip)** — Look up purchase requests, approvals, vendors, purchase orders and invoices in Zip, the AI for Procurement platform, directly from Claude. · by Zip · added October 2026
+- **[Chariot](https://claude.com/marketplace/connectors/chariot)** — Manage your nonprofit's DAF donations and deposits · by Chariot · added July 2026
+- **[Crunchbase](https://claude.com/marketplace/connectors/crunchbase-mcp)** — Access reliable company data, market signals, and forward-looking predictions to research organizations, compare performance, uncover emerging trends, and make faster, more informed business decisions · by Crunchbase · added August 2026
+- **[Datasite](https://claude.com/marketplace/connectors/datasite)** — Manage your M&A data room from Claude · by Datasite · added April 2026
+- **[Zoho Books](https://claude.com/marketplace/connectors/zohobooks)** — Zoho Books MCP Server lets AI assistants access and manage accounting data using natural language. · by Zoho Corporation · added September 2026
+- **[FreshBooks](https://claude.com/marketplace/connectors/freshbooks)** — Ask Claude how your business is really doing — straight from your FreshBooks financials · by FreshBooks · added September 2026
+- **[Etherscan](https://claude.com/marketplace/connectors/etherscan)** — Explore wallets, tokens, transactions, contracts, logs, blocks, and gas across 60+ EVM chains with Etherscan · by etherscan · added September 2026
+- **[Vibe Prospecting](https://claude.com/marketplace/connectors/vibeprospecting)** — Vibe Prospecting connects Claude to live B2B company and contact data so users can search, match, enrich, filter, and export prospects at scale. It turns natural-language requests into structured GTM workflows for lead generation, CRM enrichment, company research, executive discovery, and multi-step prospecting automation inside Claude Cowork and Claude Code. · from [explorium-ai/vibeprospecting-plugin](https://github.com/explorium-ai/vibeprospecting-plugin) · Command & skill · added January 2026
+- **[Meridian Connector for Xero](https://claude.com/marketplace/connectors/meridian-connector-for-xero)** — Delegate client accounting work to Meridian Starter from Claude or Cowork. · by Pilot.com, Inc. · added August 2026
+- **[Pigment](https://claude.com/marketplace/connectors/pigment)** — Analyze business data · by Pigment · added January 2026
+- **[Coinversa Pulse](https://claude.com/marketplace/connectors/coinversa-pulse)** — Live crypto, stock, gold & oil trading data from Hyperliquid: see what the best traders and whales are doing on Bitcoin, ETH, the S&P 500 and more · by Coinversaa Incorporated · added September 2026
+- **[Chargebee](https://claude.com/marketplace/connectors/chargebee)** — Live billing intelligence for your revenue team · by Chargebee Inc
+- **[Autosheet](https://claude.com/marketplace/connectors/autosheet)** — Agent for Google Sheets work · by Talarian · added August 2026
+- **[Yardi Virtuoso](https://claude.com/marketplace/connectors/yardi-virtuoso)** — Real-time Yardi data & insights · by Yardi · added February 2026
+- **[Questrade](https://claude.com/marketplace/connectors/questrade)** — Connect Claude to your Questrade brokerage account to check your portfolio, get real-time market data, and explore trades. · by Questrade · added July 2026
+- **[Check](https://claude.com/marketplace/connectors/pending-check)** — Run payroll, manage workers, and file taxes via Check · by Check · added November 2026
+- **[LunarCrush](https://claude.com/marketplace/connectors/lunarcrush)** — Add real-time social media data to your searches · by LunarCrush · added January 2026
+- **[docsend.com](https://claude.com/marketplace/connectors/docsend-com)** — Manage data rooms, track engagement, and move deals forward with DocSend in Claude · by Dropbox DocSend · added September 2026
+- **[Morningstar](https://claude.com/marketplace/connectors/morningstar)** — Up-to-date investment and market insights · by Morningstar · added November 2025
+- **[Navan](https://claude.com/marketplace/connectors/navan)** — Access and analyze your Navan financial and travel data · by Navan · added August 2026
+- **[Tiller](https://claude.com/marketplace/connectors/tiller)** — Connect to your transactions in your Tiller spreadsheet · by Tiller · added June 2026
+- **[Revolut X](https://claude.com/marketplace/connectors/revolut-x-67e1d4)** — Manage your crypto portfolio · by Revolut · added September 2026
+- **[Third Bridge](https://claude.com/marketplace/connectors/third-bridge)** — Expert-led enhanced insights · by Third Bridge Group · added May 2026
+- **[Wealthbox](https://claude.com/marketplace/connectors/wealthbox)** — Search, update, and manage Wealthbox data from inside Claude · by Wealthbox · added August 2026
+- **[Canary Data](https://claude.com/marketplace/connectors/canary-data)** — Perform world-class investment analysis · by Canary Data · added May 2026
+- **[Didit](https://claude.com/marketplace/connectors/didit)** — Verify identities, screen for fraud, and monitor transactions in natural language · by Didit · added July 2026
+- **[MSCI Connector](https://claude.com/marketplace/connectors/msci)** — Data you can build on · by MSCI Inc · added February 2026
+- **[Contract-Factory — Sociétés & SIREN](https://claude.com/marketplace/connectors/contract-factory-siren)** — Infos officielles des entreprises françaises (RNE) · by Contract-Factory · added July 2026
+- **[GLG](https://claude.com/marketplace/connectors/glg)** — Expert intelligence, instantly in your workflow · by Gerson Lehrman Group · added June 2026
+- **[GoCardless](https://claude.com/marketplace/connectors/gocardless)** — Build GoCardless payment API integrations · by GoCardless · added April 2026
+- **[Payhawk](https://claude.com/marketplace/connectors/payhawk)** — Ask and act on company spend: cards, invoices, travel · by Payhawk · added August 2026
+- **[MYOB](https://claude.com/marketplace/connectors/myob)** — Understand your MYOB business finances with Claude. · by MYOB · added July 2026
+- **[Moneytree](https://claude.com/marketplace/connectors/moneytree)** — Explore your financial data through conversation · by Moneytree K.K. · added July 2026
+- **[Fiscal.ai](https://claude.com/marketplace/connectors/fiscal-ai)** — Clean Public Equity Fundamental Data · by Fiscal.ai · added April 2026
+- **[Mollie](https://claude.com/marketplace/connectors/mollie)** — Online and in-person payments, subscriptions, funding, reconciliation, and fraud prevention – so growth never means more providers. · by Mollie B.V. · added September 2026
+- **[Zocks](https://claude.com/marketplace/connectors/zocks)** — Analyze client conversations, patterns, and insights. · by Zocks · added March 2026
+- **[Rillet](https://claude.com/marketplace/connectors/rillet)** — Query your live GL and financials in plain English · by Rillet · added April 2026
+- **[Zacks Data](https://claude.com/marketplace/connectors/zacks-data)** — Trusted Financial Data from Zacks Investment Research · by Zacks Investment Research · added July 2026
+- **[Schwab Advisor Services](https://claude.com/marketplace/connectors/schwab-advisor-services)** — Less time searching. More time focused on your clients. For professional use only. · by Charles Schwab · added October 2026
+- **[Nansen](https://claude.com/marketplace/connectors/nansen)** — Crypto and blockchain analytics for tokens, wallets and Smart Money across Ethereum, Solana, Base, Hyperliquid and more. · by Nansen · added September 2026
+- **[Aiera](https://claude.com/marketplace/connectors/aiera)** — Live events, filings, company publications, and more · by Aiera · added November 2025
+- **[Daloopa](https://claude.com/marketplace/connectors/daloopa)** — Financial fundamental data and KPIs with hyperlinks · by Daloopa · added November 2025
+- **[Zoho Invoice](https://claude.com/marketplace/connectors/zohoinvoice)** — Zoho Invoice MCP Server lets AI assistants manage invoices, payments, and billing data using natural language. · by Zoho Corporation · added September 2026
+- **[Plaid Developer Tools](https://claude.com/marketplace/connectors/plaid)** — Monitor, debug, and optimize your Plaid integration · by Plaid · added November 2025
+- **[Public Holdings](https://claude.com/marketplace/connectors/public-holdings)** — View your Public portfolio, market data and preflight trades · by Public.com · added August 2026
+- **[Ticket Tailor](https://claude.com/marketplace/connectors/ticket-tailor)** — Event platform for managing tickets, orders & more · by Ticket Tailor · added November 2025
+- **[Ramp Data](https://claude.com/marketplace/connectors/ramp-data)** — Search and analyze Ramp spend across 50,000+ businesses · by Ramp · added May 2026
+- **[Airwallex](https://claude.com/marketplace/connectors/airwallex-c8725a)** — Manage global finances · by Airwallex · added September 2026
+- **[Datarails FinanceOS](https://claude.com/marketplace/connectors/datarails-financeos)** — Query and analyze your company's consolidated financial data from Datarails FinanceOS. · by Datarails · added August 2026
+- **[Jump](https://claude.com/marketplace/connectors/jump-mcp)** — Trusted AI for advisors & financial professionals · by Jump · added July 2026
+- **[Kick](https://claude.com/marketplace/connectors/kick-co)** — Search, categorize, edit, and report in Kick. · by Kick · added July 2026
+- **[Orion](https://claude.com/marketplace/connectors/orion-advisor-solutions)** — Bring Orion Connect portfolio data and Redtail CRM together in Claude — prep for client meetings, capture follow-ups, prioritize your pipeline, and turn reports into talking points. · by Orion · added August 2026
+- **[Intuit Developer](https://claude.com/marketplace/connectors/intuit-developer)** — Build and test integrations with Intuit APIs. · by Intuit · added October 2026
+- **[Chronograph](https://claude.com/marketplace/connectors/chronograph)** — Interact with your Chronograph data directly in Claude · by Chronograph · added November 2025
+- **[Campfire](https://claude.com/marketplace/connectors/campfire)** — Search, analyze, and export Campfire data · by Campfire · added February 2026
+- **[Bonsai](https://claude.com/marketplace/connectors/bonsai)** — CRM, proposals, contracts, time tracking and invoices for freelancers and consultants · by Bonsai by Zoom · added July 2026
+- **[OKX-Global-ATK-Simple](https://claude.com/marketplace/connectors/okx-global-atk-simple)** — Crypto markets, smart money, news and portfolio data · by OKX · added August 2026
+- **[Abacum](https://claude.com/marketplace/connectors/abacum-ai)** — Your FP&A data, one question away · by Abacum · added July 2026
+- **[Guidepoint](https://claude.com/marketplace/connectors/guidepoint)** — Real-time access to trusted expert knowledge · by Guidepoint · added May 2026
+- **[viaNexus vAST](https://claude.com/marketplace/connectors/vianexus-vast)** — Power AI workflows with viaNexus: a financial data marketplace delivering prices, news, fundamentals, and global macro economic data directly from trusted provider partners. · by viaNexus
+- **[Sumsub](https://claude.com/marketplace/connectors/sumsub)** — Verify identities, businesses, and prevent fraud · by Sumsub
+- **[Specter](https://claude.com/marketplace/connectors/specter)** — Company discovery & research · by Specter Labs · added September 2026
+- **[Dext](https://claude.com/marketplace/connectors/dext)** — For accounting and bookkeeping firms: ask Dext about client data health, VAT and CT positions, aged debt, workflow and team capacity - across one client or your whole portfolio. Read-only. · by Dext · added September 2026
+- **[Ideals](https://claude.com/marketplace/connectors/vdr-ideals)** — Search, manage, and update your Ideals project from Claude · by Ideals · added July 2026
+- **[Cashfree](https://claude.com/marketplace/connectors/cashfree)** — Your All in One AI Assistant · by Cashfree Payments Pvt. Ltd. · added August 2026
+- **[Bitpanda](https://claude.com/marketplace/connectors/bitpanda)** — Build with Bitpanda · by Bitpanda · added October 2026
+- **[Black Diamond](https://claude.com/marketplace/connectors/black-diamond)** — Client, portfolio, and performance data for advisors · by SS&C Black Diamond · added September 2026
+- **[Omega Point](https://claude.com/marketplace/connectors/omega-point)** — Turn market, index, and portfolio data into decisions: institutional risk, performance, and factor analytics in one place. · by Omega Point · added July 2026
+- **[CB Insights](https://claude.com/marketplace/connectors/cb-insights)** — Predictive intelligence on private companies · by CB Insights · added March 2026
+- **[Speeda](https://claude.com/marketplace/connectors/speeda)** — Bring Speeda's trusted business intelligence into your AI apps and tools: standardized company financials, industry reports, expert insights, and startup data. · by Uzabase, Inc. · added June 2026
+- **[PicPay](https://claude.com/marketplace/connectors/picpay)** — PicPay. Seu próximo banco. · by PicPay · added August 2026
+- **[LSEG](https://claude.com/marketplace/connectors/london-stock-exchange-group)** — Price bonds, analyze yield curves, evaluate FX carry trades, value options, and build macro dashboards using LSEG financial data and analytics. · from [lseg-api-samples/lseg-claude-plugin](https://github.com/lseg-api-samples/lseg-claude-plugin) · added November 2025
+- **[Orla](https://claude.com/marketplace/connectors/orla)** — Your books, open to Claude: accounts and balances, transactions, budgets, net worth, who owes whom. It records and sorts. It cannot move money. · by Digital Flow PTE Ltd. · added September 2026
+- **[Moody's Credit MCP](https://claude.com/marketplace/connectors/moodys-analytics)** — Risk insights, analytics, and decision intelligence · by Moody's Analytics · added November 2025
+- **[S&P Global - Adaptive Retrieval](https://claude.com/marketplace/connectors/s-p-global-adaptive-retrieval)** — Flexible data access for complex workflows · by S&P Global · added June 2026
+- **[BoldTrail BackOffice](https://claude.com/marketplace/connectors/boldtrail-backoffice)** — Simplify real estate transactions and automate back-office tasks with BoldTrail BackOffice — built for faster, smarter workflow · by BoldTrail BackOffice · added September 2026
+- **[Papermark](https://claude.com/marketplace/connectors/papermark)** — Manage your data rooms and tracked documents from Claude · by Papermark · added August 2026
+- **[BiggerPockets](https://claude.com/marketplace/connectors/biggerpockets)** — Underwrite real estate deals and search BiggerPockets' investing library. · by BiggerPockets, LLC · added August 2026
+- **[Digits](https://claude.com/marketplace/connectors/digits)** — Track and analyze your finances with Digits · by Digits Financial, Inc. · added April 2026
+- **[Tabs](https://claude.com/marketplace/connectors/tabs)** — Make complex revenue simple at scale. · by Tabs Platform, Inc. · added July 2026
+- **[Grasp](https://claude.com/marketplace/connectors/grasp)** — Find, screen and analyse private-market opportunities · by Grasp AI
+- **[Cube Software](https://claude.com/marketplace/connectors/cube-software)** — Bring trusted Cube financial context into Claude. Analyze performance, model scenarios, and move decisions into action, with your Cube permissions enforced on every request. · by Cube · added October 2026
+- **[Light](https://claude.com/marketplace/connectors/light)** — Work with your Light finance data in Claude · by Light · added July 2026
+- **[Summ](https://claude.com/marketplace/connectors/summ)** — Connect your Summ account to your AI assistant to review crypto transactions, resolve reconciliation issues, and check tax reports in plain language. · by Summ · added August 2026
+- **[CoinDesk](https://claude.com/marketplace/connectors/coindesk)** — Access Live & Historical Crypto Data, Indices · by CoinDesk · added May 2026
+- **[NumbersGame MCP](https://claude.com/marketplace/connectors/numbersgame-mcp)** — Query and update QuickBooks Online and Xero from Claude — invoices, bills, reports, and reconciliations. · by Numbers Game B.V. · added September 2026
+- **[Intuit TurboTax](https://claude.com/marketplace/connectors/intuit-turbotax)** — Estimate tax refunds and connect with live tax experts · by Intuit · added March 2026
+- **[Vanguard Advisor Tools](https://claude.com/marketplace/connectors/vanguard-advisor-tools)** — Access Vanguard models data and content from Claude · by Vanguard · added September 2026
+- **[Ontra](https://claude.com/marketplace/connectors/ontra)** — Query your Ontra data directly from any AI tool · by Ontra · added June 2026
+- **[Keel](https://claude.com/marketplace/connectors/keel)** — Build & backtest Hyperliquid strategies · by Keel Software, Inc. · added September 2026
+- **[AngelList](https://claude.com/marketplace/connectors/angellist)** — Turn your fund into something you can talk to. · by AngelList · added July 2026
+- **[Privacy.com](https://claude.com/marketplace/connectors/privacy)** — Manage virtual cards and track your spending patterns · by Privacy.com · added May 2026
+- **[IBISWorld](https://claude.com/marketplace/connectors/ibisworld)** — Financials, risk data and analysis on 50,000 industries · by IBISWorld · added April 2026
+- **[Embat](https://claude.com/marketplace/connectors/embat)** — Ask Embat about cash, debt, payments, and accounting · by Embat · added June 2026
+- **[Wealth.com](https://claude.com/marketplace/connectors/wealth-com)** — Bring your clients' estate plans, tax returns, and documents into Claude — with instant snapshots, risk analysis, and advisor-ready summaries. · by Wealth.com · added August 2026
+- **[Bajaj Finance](https://claude.com/marketplace/connectors/bajaj-finance)** — View your Bajaj Finance loan status, upcoming EMIs, and EMI Card limit · by Bajaj Finance Ltd · added October 2026
+- **[Carbon Arc](https://claude.com/marketplace/connectors/carbonarc)** — Data infrastructure for the AI economy · by Carbon Arc · added July 2026
+- **[Fitch Solutions](https://claude.com/marketplace/connectors/fitch-solutions)** — Fitch credit intelligence, inside your AI workflow · by Fitch Solutions · added June 2026
+- **[Airwallex Developer](https://claude.com/marketplace/connectors/airwallex)** — Integrate with the Airwallex Platform using Claude · by Airwallex · added February 2026
+- **[Finaloop](https://claude.com/marketplace/connectors/plus-margins)** — Your business financial brain. Talk to every number in your business, in real-time · by Finaloop, Inc.
+- **[OnePay](https://claude.com/marketplace/connectors/onepay)** — Get answers about your OnePay accounts from Claude · by OnePay · added August 2026
+- **[Anrok](https://claude.com/marketplace/connectors/anrok)** — Read and update Anrok tax data · by Anrok · added October 2026
+- **[BlackRock Advisor Center](https://claude.com/marketplace/connectors/blackrock-advisor-center)** — BlackRock Advisor Center 360° skills for AC360 capability routing, guided benchmark selection, guided portfolio building, portfolio observations and opportunities, wealth projections, portfolio review, and capital gains and tax analysis using Advisor Center MCP tools. · from [blackrock/advisor-center-agent-skills](https://github.com/blackrock/advisor-center-agent-skills) · added August 2026
+- **[Macrobond Assist](https://claude.com/marketplace/connectors/macrobond-ai-datafeed-mcp)** — Spend your time on the analysis, not on finding the data · by Macrobond Financial AB · added August 2026
+- **[Oxford Economics](https://claude.com/marketplace/connectors/oxford-economics)** — Access Oxford Economics’ trusted economic analysis and data directly in Claude. · by Oxford Economics · added July 2026
+- **[Sequence](https://claude.com/marketplace/connectors/sequencehq)** — Billing, invoicing, and revenue data tools for Sequence · by Sequence · added June 2026
+- **[Zoho Billing](https://claude.com/marketplace/connectors/zohobilling)** — Zoho Billing MCP Server lets AI assistants access and manage billing and subscription data using natural language. · by Zoho Corporation · added September 2026
+- **[Lumonic](https://claude.com/marketplace/connectors/lumonic)** — Analyze portfolio data and reporting in Claude · by Lumonic
+- **[Clear Street](https://claude.com/marketplace/connectors/clearstreet)** — Research and Analyze Stocks and Options. · by Clear Street, LLC. · added July 2026
+- **[Taktile](https://claude.com/marketplace/connectors/taktile)** — Build, test, and explain automated decisions in Taktile · by Taktile · added September 2026
+- **[Versine](https://claude.com/marketplace/connectors/versine)** — Send, request and split money with friends from within Claude - every payment is approved by you in the Versine app. · by Versine · added November 2026
+- **[stub](https://claude.com/marketplace/connectors/stub)** — Super simple AI native accounting · by stub · added September 2026
+- **[Atlar](https://claude.com/marketplace/connectors/atlar)** — Query your live treasury data: accounts, balances, transactions, and forecasts—directly from Claude. · by Atlar AB · added August 2026
+- **[Hanover Park](https://claude.com/marketplace/connectors/hanover-park)** — Run your investment firm in real-time with access to portfolio, accounting, performance and LP data. · by Hanover Park · added June 2026
+- **[Mastercard Developers](https://claude.com/marketplace/connectors/mastercard-developers)** — Up-to-date Mastercard APIs, docs, and guides · by Mastercard
+- **[Pliant](https://claude.com/marketplace/connectors/pliant)** — Query and manage your Pliant corporate spend, cards, team, and accounting directly in Claude. · by Pliant · added September 2026
+- **[Grasshopper Bank](https://claude.com/marketplace/connectors/grasshopper-bank)** — Query and analyze your financial data · by Grasshopper Bank · added May 2026
+- **[Intralinks DealCentre AI](https://claude.com/marketplace/connectors/intralinks-dealcentre-ai)** — AI-powered access to DealCentre AI data rooms for M&A due diligence · by SS&C Intralinks · added September 2026
+- **[Checkout.com](https://claude.com/marketplace/connectors/checkout-com)** — Investigate, troubleshoot, and understand payment operations. · by Checkout.com · added October 2026
+- **[Aiwyn Tax (formerly Column Tax)](https://claude.com/marketplace/connectors/aiwyn-tax)** — Estimate your federal & state taxes with Aiwyn's tax engine · by Aiwyn, Inc. · added March 2026
+- **[MT Newswires](https://claude.com/marketplace/connectors/mt-newswires)** — Trusted real-time global financial news provider · by MT Newswires · added November 2025
+- **[Verisk XactRestore](https://claude.com/marketplace/connectors/verisk-xactrestore)** — Natural-language estimating for XactRestore · by Verisk Analytics, Inc. · added May 2026
+- **[DualEntry](https://claude.com/marketplace/connectors/dualentry)** — Search, create, and manage your DualEntry accounting data · by DualEntry
+- **[Franklin Templeton Funds and Insights](https://claude.com/marketplace/connectors/franklin-templeton-funds-and-insights)** — Explore public Franklin Templeton fund information, document links and published investment insights. · by Franklin Templeton · added October 2026
+- **[D&B Risk Analytics](https://claude.com/marketplace/connectors/dnb-risk-analytics)** — Execute risk workflows powered by the D&B Commercial Graph™ · by Dun & Bradstreet · added May 2026
+- **[TaxAct](https://claude.com/marketplace/connectors/taxact)** — Estimate your refund, and check what documents you need · by TaxAct
+- **[Cotality](https://claude.com/marketplace/connectors/cotality-mcp-server)** — Access Cotality’s property and location intelligence · by Cotality · added July 2026
+- **[Melio](https://claude.com/marketplace/connectors/melio)** — Access your financial data, review what’s due, and set up bills for secure payment in Melio. · by Melio · added November 2026
+- **[D&B Finance Analytics](https://claude.com/marketplace/connectors/db-fa-mcp)** — Commercial credit decisioning and portfolio risk workflows for AI · by Dun & Bradstreet · added June 2026
+- **[Archera](https://claude.com/marketplace/connectors/archera)** — Archera enables companies to understand and commit to the cloud on the best terms for their business · by Archera.ai · added July 2026
+- **[BWG Global Research](https://claude.com/marketplace/connectors/bwg-global-research)** — Primary Research & Data. Actionable Intelligence. · by BWG Global · added October 2026
+- **[ICE Data Services](https://claude.com/marketplace/connectors/ice-data-services)** — Analyze U.S. fixed income trade and reference data · by Intercontinental Exchange, Inc. · added April 2026
+- **[Hebbia](https://claude.com/marketplace/connectors/hebbia)** — AI for financial rigor · by Hebbia
+- **[PaperOffice](https://claude.com/marketplace/connectors/paperoffice)** — Built for companies. Ready for AI agents. The headless DMS for Claude: search, read, extract, approve, send for signing and archive documents in your own account, with your permissions. · by PaperOffice · added September 2026
+- **[CiteLLM](https://claude.com/marketplace/connectors/citellm)** — The verification layer for answers from your PDFs · by Superdocs · added October 2026
+- **[TreppMCP](https://claude.com/marketplace/connectors/treppmcp)** — Bring Trepp's trusted CRE, CMBS, CRE CLO, and Lending data, analytics, and market intelligence directly into your AI workflows. · by Trepp · added August 2026
+- **[Breezing](https://claude.com/marketplace/connectors/breezing)** — Crypto accounting for Xero, QuickBooks and Bexio Alternative: Categorize, reconcile and book crypto in your ledger · by Breezing SA · added September 2026
+- **[Ratehub Mortgage](https://claude.com/marketplace/connectors/ratehub-mortgage)** — Find and compare Canada’s best mortgage rates · by Ratehub.ca · added July 2026
+- **[Verisk Underwriting Intelligence](https://claude.com/marketplace/connectors/verisk-underwriting-intelligence)** — Ask questions. Get underwriting insights from Verisk. · by Verisk Analytics · added May 2026
+- **[Monk](https://claude.com/marketplace/connectors/monk)** — MCP Server for interacting with Monk Finance Platform · by Monk · added June 2026
+- **[SuperBooks](https://claude.com/marketplace/connectors/superbooks)** — Financial OS for small businesses · by Devino Solutions · added September 2026
+- **[nCino MCP](https://claude.com/marketplace/connectors/ncino-mcp)** — Manage and troubleshoot your nCino configuration with Claude. · by nCino · added August 2026
+- **[Morningstar Credit Analytics](https://claude.com/marketplace/connectors/morningstar-credit-analytics)** — Structured credit insights and analytics · by Morningstar Credit Analytics · added June 2026
+- **[Polywhaler](https://claude.com/marketplace/connectors/polywhaler)** — Whale trades, trade scores and Smart Money rankings for Polymarket and Kalshi, so Claude can research prediction market flow for you. · by Polywhaler · added November 2026
+- **[CAISey](https://claude.com/marketplace/connectors/caisey)** — CAISey gives CAIS platform users access to alternative investment products data made available on the platform. · by CAIS · added September 2026
+- **[agri-mcp.tcit.cl](https://claude.com/marketplace/connectors/agri-mcp-tcit-cl)** — Manage farm operations in AGRI: labor tasks, harvest, irrigation, inventory, purchasing and cost reports. · by AGRI SpA · added September 2026
+- **[Jedox](https://claude.com/marketplace/connectors/jedox)** — Adaptable AI-driven FP&A and performance management software · by Jedox · added August 2026
+- **[QuickStart](https://claude.com/marketplace/connectors/quickstart)** — AI-powered accounting · by Oracle NetSuite · added October 2026
+- **[Revax](https://claude.com/marketplace/connectors/revax)** — MCP for Revax's tax research platform with cited answers across 30+ juristictions. · by Revax Technologies Limited · added August 2026
+- **[Capital Group](https://claude.com/marketplace/connectors/capital-group)** — Investment and portfolio insights, right in your workflow · by The Capital Group Companies, Inc. · added November 2026
+- **[Invezgo](https://claude.com/marketplace/connectors/invezgo)** — Indonesian stock market data (IDX/BEI): prices, broker summary, foreign flow, shareholders, financials, and screener, plus your Invezgo portfolio and watchlist. · by Invezgo · added November 2026
+- **[Addepar MCP](https://claude.com/marketplace/connectors/addepar)** — Bring Addepar portfolio intelligence into Claude · by Addepar · added August 2026
+- **[Invesco for Advisors](https://claude.com/marketplace/connectors/invesco-for-advisors)** — Tools to help solve your investing and business challenges · by Invesco · added October 2026
+- **[nCino Mortgage LO MCP](https://claude.com/marketplace/connectors/ncino-mortgage-lo-mcp)** — Manage nCino Mortgage pipeline with Claude · by nCino · added August 2026
+- **[FINNY](https://claude.com/marketplace/connectors/finny)** — Your FINNY campaigns, website visitor tracking, and prospect uploads in Claude. · by FINNY AI Inc. · added October 2026
+- **[Nevis](https://claude.com/marketplace/connectors/nevis)** — The AI platform for wealth management · by Nevis Inc. · added October 2026
+- **[Clear Street Studio](https://claude.com/marketplace/connectors/clear-street-studio)** — Query your Clear Street Studio portfolio in Claude: holdings, positions, orders, trades, and P&L and more. · by Clear Street Technologies LLC · added November 2026
+- **[Flourish Financial](https://claude.com/marketplace/connectors/flourish-financial)** — Securely access and analyze Flourish client data from Claude · by Flourish · added July 2026
+- **[BillingMart](https://claude.com/marketplace/connectors/billingmart)** — BillingMart.com MCP Server- Invoice drafts, estimates, client lookup, expenses, and billing reports · by BillingMart.com LLC · added October 2026
+- **[Kolena](https://claude.com/marketplace/connectors/kolena)** — Codify document workflows. Run them on everything. Act on what they find · by Kolena · added October 2026
+- **[CREparser Deal Review](https://claude.com/marketplace/connectors/creparser-deal-review)** — Cited reviews of rent rolls, T12s, OMs, loans and leases · by Superdocs · added October 2026
+- **[Daffy MCP](https://claude.com/marketplace/connectors/daffy-mcp)** — Check your Daffy fund, donations and charities · by Daffy · added September 2026
+- **[Clarity AI](https://claude.com/marketplace/connectors/clarity-ai)** — Simulate fund classifications under proposed SFDR 2.0 · by Clarity AI · added March 2026
+- **[ARAG Spain Insurance Products](https://claude.com/marketplace/connectors/arag-spain-insurance)** — Explore ARAG insurance products in Spain. Initially, learn about ARAG Home Rental and request an indicative annual price. · by InfiniteWatch · added October 2026
+- **[J.P. Morgan Asset Management (55ip)](https://claude.com/marketplace/connectors/j-p-morgan-asset-management-55ip)** — Develop and analyze personalized, tax-aware portfolio transition scenarios · by J.P. Morgan Asset Management (55ip) · added October 2026
+- **[Pinelabs one](https://claude.com/marketplace/connectors/pinelabs-one)** — View transactions, settlements, stores, POS support, and PineAI workflows from your Pine Labs One merchant account. · by PineLabs · added September 2026
+- **[nCino Mortgage Admin MCP](https://claude.com/marketplace/connectors/ncino-mortgage-admin-mcp)** — Manage nCino Mortgage users with Claude · by nCino · added August 2026
+- **[Legistry](https://claude.com/marketplace/connectors/legistry)** — Gründung, Buchführung und Jahresabschluss für GmbH und UG: Buchungen und Belege nachschlagen, Rechnungen schreiben und Meldungen an Finanzamt und Gewerbeamt vorbereiten. · by Legistry GmbH · added October 2026
+- **[Kepler](https://claude.com/marketplace/connectors/kepler)** — Connect your Kepler account for sourced financial analysis and model building · by Kepler · added July 2026
+- **[NumbersGame Ramp](https://claude.com/marketplace/connectors/numbersgame-ramp)** — Read your clients' Ramp spend next to their books · by Numbers Game B.V. · added October 2026
+- **[Ceviche](https://claude.com/marketplace/connectors/ceviche)** — Ask questions about your fund's bills, approvals and allocations in Ceviche. Read-only. · by Ceviche · added October 2026
+- **[Paytm Payment Gateway](https://claude.com/marketplace/connectors/paytm-for-business)** — Make Claude your Paytm Payments assistant · by Paytm Payments Services Limited · added June 2026
+- **[NumbersGame MCP Square](https://claude.com/marketplace/connectors/numbersgame-mcp-square)** — Book your clients' Square sales into their books · by Numbers Game B.V. · added October 2026
+- **[AdvisorWorld Reference Data](https://claude.com/marketplace/connectors/advisorworld-reference-data)** — Compare sourced U.S. state tax reference data · by AdvisorWorld.com · added September 2026
+- **[Taokeh](https://claude.com/marketplace/connectors/taokeh)** — Accounting and payroll for Malaysian small businesses. Claude reads your live books and files drafts you approve in Taokeh. Nothing posts by itself. · by Taokeh · added November 2026
+- **[Conquest MCP Server](https://claude.com/marketplace/connectors/conquest-mcp-server)** — Conquest’s verifiable AI financial advice engine in Claude — create plans, review client goals, and apply SAM strategies right where you work. · by Conquest · added October 2026
+- **[Rockhopper](https://claude.com/marketplace/connectors/rockhopper)** — The audit trail and governance layer for every file your team and your AI touch. · by Rockhopper Inc. · added July 2026
+- **[Lukka Prediction Markets Data MCP](https://claude.com/marketplace/connectors/lukka-predmar)** — Prediction market intelligence across several venues, including Kalshi and Polymarket: market discovery, classification, pricing, open interest and volume. · by Lukka Inc · added July 2026
+- **[OnChainDiligence](https://claude.com/marketplace/connectors/onchaindiligence)** — Inspect autonomous payments before execution and independently verify evidence afterward. · by OnChainDiligence · added September 2026
+- **[Pine Labs Payments Assistant](https://claude.com/marketplace/connectors/pine-labs-payments-assistant)** — Query your Pine Labs payments data in plain language — orders, transactions, settlements, subscriptions and success rates, plus integration help for developers. · by Pine Labs · added August 2026
+- **[Revalidata Contracts](https://claude.com/marketplace/connectors/prism-mcp)** — Revalidata – Contract Deadline Reader · by Built AI, Inc. · added September 2026
+- **[Intuit Accountant Suite](https://claude.com/marketplace/connectors/intuit-accountant-suite)** — Bring your client books and firm permissions into Claude. Don't have an Intuit Accountant Suite account? Create a free account to get started. Switch between clients in one conversation with the same role-based access. Categorize and match transactions, reconcile accounts, close the books, and run reports like P&L, balance sheet and A/R and A/P aging. You choose which actions need your approval, with a full audit log of completed work. Running a small business? Use Intuit QuickBooks instead. · by Intuit · Beta · New · added December 2026

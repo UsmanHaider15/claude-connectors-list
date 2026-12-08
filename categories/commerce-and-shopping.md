@@ -1,0 +1,69 @@
+# Commerce & shopping connectors for Claude
+
+63 connectors whose page on Claude's public marketplace lists **Commerce & shopping**, in the directory's own order. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category)
+
+- **[Shopify](https://claude.com/marketplace/connectors/shopify)** — Build, manage, and analyze your Shopify store · by Shopify · added April 2026
+- **[Metricool Social Media Management](https://claude.com/marketplace/connectors/metricool-social-media-management)** — Schedule posts, analyze, and manage social media with AI · by Metricool · added June 2026
+- **[Wix](https://claude.com/marketplace/connectors/wix)** — Create a website or online store, get a domain, and manage it all on Wix · by Wix · added January 2026
+- **[Hostinger Connector](https://claude.com/marketplace/connectors/hostinger-connector)** — Manage your Hostinger services via Claude — deploy websites, launch eCommerce stores, configure domains and DNS, control VPS servers, run email marketing campaigns, and manage your subscriptions. · by Hostinger · added August 2026
+- **[WordPress](https://claude.com/marketplace/connectors/wordpress-com)** — Build & publish with WordPress · by Automattic (WordPress.com) · added January 2026
+- **[Zillow](https://claude.com/marketplace/connectors/zillow)** — Search homes, rentals, neighborhoods, and affordability · by Zillow Inc. · added August 2026
+- **[SlickTrip](https://claude.com/marketplace/connectors/slicktrip)** — Search flights, hotels and seats, then get alerted the moment a price drops. · by SlickTrip · added September 2026
+- **[Squarespace](https://claude.com/marketplace/connectors/squarespace)** — Find a domain name for your next idea, and run your Squarespace store's orders, products and customers, all from Claude. · by Squarespace · added October 2026
+- **[Helium 10](https://claude.com/marketplace/connectors/helium-10)** — Access your Helium 10 data directly in Claude · by Helium 10 · added July 2026
+- **[Kajabi](https://claude.com/marketplace/connectors/kajabi)** — Build and grow your Kajabi business with Claude · by Kajabi · added August 2026
+- **[Windsor.ai for Paid Media](https://claude.com/marketplace/connectors/windsor-ai-for-paid-media)** — Create and manage Google Ads and Meta Ads (Facebook) campaigns, find wasted spend, manage TikTok, LinkedIn, Microsoft (Bing) and Amazon Ads, and report on all your PPC and paid social advertising. · by Windsor.ai · added September 2026
+- **[OpenRush](https://claude.com/marketplace/connectors/openrush)** — SEO and competitor analysis with live search data: keyword research, rank tracking, gap analysis, and site audits · by OpenRush · added July 2026
+- **[Adspirer Search Ads](https://claude.com/marketplace/connectors/adspirer-search-ads)** — PPC and paid search agent for Google Ads and Microsoft Advertising (Bing Ads) — does competitor ads research, plans, launches, and autonomously runs your search advertising campaigns. · by Adspirer · added September 2026
+- **[Bling MCP](https://claude.com/marketplace/connectors/bling-mcp)** — Access and manage your Bling directly in Claude. · by Bling · added September 2026
+- **[MyChatBot](https://claude.com/marketplace/connectors/mychatbot)** — Build and run an AI sales agent for your business · by MyChatBot Corp · added July 2026
+- **[Amazon Selling Partner](https://claude.com/marketplace/connectors/amazon-selling-partner)** — Amazon Selling Partner MCP · by Amazon · added September 2026
+- **[idealista](https://claude.com/marketplace/connectors/idealista)** — Find properties to buy or rent · by idealista S.A.U. · added August 2026
+- **[Shop](https://claude.com/marketplace/connectors/shop)** — All your favorite brands · by Shopify
+- **[Yelp](https://claude.com/marketplace/connectors/yelp)** — Discover and connect with local services, restaurants, and nearby businesses · by Yelp Inc. · added September 2026
+- **[Zomato](https://claude.com/marketplace/connectors/zomato)** — Fast & easy online food ordering and delivery service · by Eternal Limited
+- **[Zendesk MCP Bridge](https://claude.com/marketplace/connectors/zendesk-mcp-bridge)** — Triage, investigate, update and report on Zendesk tickets. · by Zendesk, Inc · added November 2026
+- **[Autosheet](https://claude.com/marketplace/connectors/autosheet)** — Agent for Google Sheets work · by Talarian · added August 2026
+- **[AfterShip Channels for TikTok Shop](https://claude.com/marketplace/connectors/aftership-channels-for-tiktok-shop)** — List, sync & grow your TikTok Shop business · by AfterShip · added July 2026
+- **[OneSignal](https://claude.com/marketplace/connectors/onesignal)** — Agentic access to OneSignal’s customer engagement platform for messaging, users, and analytics. · by OneSignal · added June 2026
+- **[Brek - Hotel Wholesale Booking](https://claude.com/marketplace/connectors/brek-hotel-wholesale-booking)** — Search and compare hotels with public and private wholesale rates. · by Brek · added September 2026
+- **[Carrefour](https://claude.com/marketplace/connectors/carrefour)** — Faites vos courses rapidement · by Carrefour
+- **[VistaPrint](https://claude.com/marketplace/connectors/vistaprint)** — Create custom printed products · by VistaPrint · added September 2026
+- **[Shippo](https://claude.com/marketplace/connectors/shippo)** — Multi-carrier shipping, from a single package to high volume: compare live rates across USPS, UPS, FedEx, DHL, and 40+ carriers, then buy labels, validate addresses, and track packages. · by Shippo · added June 2026
+- **[GetYourGuide](https://claude.com/marketplace/connectors/getyourguide)** — Book Tours & Activities · by GetYourGuide Deutschland GmbH · added August 2026
+- **[ShipBob](https://claude.com/marketplace/connectors/shipbob)** — Your orders, inventory, and shipments from any prompt · by ShipBob
+- **[Fourthwall](https://claude.com/marketplace/connectors/fourthwall)** — Make custom merch & streetwear · by Fourthwall · added July 2026
+- **[CarGurus](https://claude.com/marketplace/connectors/cargurus)** — Find, buy, and research cars · by CarGurus, Inc. · added August 2026
+- **[Sendcloud](https://claude.com/marketplace/connectors/sendcloud-mcp)** — Manage your shipping without leaving the chat. · by Sendcloud · added July 2026
+- **[Ticketmaster](https://claude.com/marketplace/connectors/ticketmaster)** — Search Ticketmaster For Events And View Tickets · by Ticketmaster · added June 2026
+- **[Airwallex](https://claude.com/marketplace/connectors/airwallex-c8725a)** — Manage global finances · by Airwallex · added September 2026
+- **[ClickFunnels](https://claude.com/marketplace/connectors/clickfunnels)** — Connect Claude to ClickFunnels to view, create, and update your funnels, contacts, courses, and store data. · by ClickFunnels · added July 2026
+- **[Adspirer Retail Media Ads](https://claude.com/marketplace/connectors/adspirer-retail-media-ads)** — Retail media agent for Amazon Ads and Walmart Connect — Sponsored Products, Sponsored Brands and Sponsored Display. Plans, launches, and optimizes your retail advertising campaigns with your approval · by Adspirer · added October 2026
+- **[Katana Cloud Inventory](https://claude.com/marketplace/connectors/katana-cloud-inventory)** — Run inventory, orders and production in Katana from Claude · by Katana Cloud Inventory · New · added December 2026
+- **[Loomi Connect](https://claude.com/marketplace/connectors/loomi-connect)** — Bloomreach's layer for exposing commerce intelligence, marketing, analytics, and search. · by Bloomreach Product · added September 2026
+- **[Subtotal: For Shoppers](https://claude.com/marketplace/connectors/my-subtotal)** — Link your retail accounts, ask about your own purchases at Walmart, Target, Amazon and more, and choose which brands receive them. · by Subtotal, Inc. · Trending · added November 2026
+- **[AfterShip Post-Purchase](https://claude.com/marketplace/connectors/aftership-post-purchase)** — Track shipments and returns with AfterShip context · by AfterShip · added July 2026
+- **[Shopping by Supraise](https://claude.com/marketplace/connectors/shopping)** — Shop Amazon, Walmart, Target, Best Buy and more in one place: compare prices, find gifts, and pay on Supraise. · by Supraise · Trending · added October 2026
+- **[Terminal49](https://claude.com/marketplace/connectors/terminal49)** — Track ocean shipments and containers · by Terminal49, Inc. · added August 2026
+- **[Shipt](https://claude.com/marketplace/connectors/shipt)** — Groceries and more, delivered same-day from your favorite local stores. · by Shipt · added August 2026
+- **[pagesjaunes](https://claude.com/marketplace/connectors/pagesjaunes)** — Find the right local professional in France · by pagesjaunes · added June 2026
+- **[Carbon Arc](https://claude.com/marketplace/connectors/carbonarc)** — Data infrastructure for the AI economy · by Carbon Arc · added July 2026
+- **[Zoho Billing](https://claude.com/marketplace/connectors/zohobilling)** — Zoho Billing MCP Server lets AI assistants access and manage billing and subscription data using natural language. · by Zoho Corporation · added September 2026
+- **[Checkatrade](https://claude.com/marketplace/connectors/checkatrade)** — Find trusted local tradespeople and book fixed-price jobs — without leaving Claude. · by Checkatrade · added July 2026
+- **[Domain for Anything by WeInc](https://claude.com/marketplace/connectors/weinc-domain-for-anything)** — Point a domain you own at anything: your Notion page, Linktree, Shopify store, booking page, Google Doc or a page made in Claude. Secure https, one DNS change, right from chat. · by WeInc · Trending · added November 2026
+- **[Flipsnack](https://claude.com/marketplace/connectors/flipsnack)** — Find, create, update, share, embed, and get analytics for the flipbooks in your Flipsnack account. · by Flipsnack · added October 2026
+- **[Instant Website by WeInc](https://claude.com/marketplace/connectors/weinc-instant-website)** — Say "make me a website" and see a real one in about a second. Say yes and it is live on its own link within seconds, with a contact form that reaches you. · by WeInc · added November 2026
+- **[Helena by Enrich Labs](https://claude.com/marketplace/connectors/helena-by-enrich-labs)** — Your AI marketer for paid ads, SEO, email, social, and analytics · by Enrich Labs · added July 2026
+- **[Domino's India](https://claude.com/marketplace/connectors/dominos-india)** — Discover, customise, and order your favourite Domino's meals—all without leaving the conversation. · by Jubilant Foodworks Limited · added July 2026
+- **[Merch Maker](https://claude.com/marketplace/connectors/merch-maker)** — Turn an idea into merch · by Merch Maker · added November 2026
+- **[Subbly](https://claude.com/marketplace/connectors/subbly)** — The all-in-one ecommerce platform · by Subbly · added November 2026
+- **[Shop by Razorpay](https://claude.com/marketplace/connectors/razorpay-ace)** — Enable Agentic Commerce across Diverse Set of Merchants in India from Product Discovery to Payments · by Razorpay · added October 2026
+- **[Print.com](https://claude.com/marketplace/connectors/printdotcom)** — Get inspired,configure and price print products from our full catalogue and manage Print.com orders without leaving Claude. · by Print.com · added July 2026
+- **[Merchkit](https://claude.com/marketplace/connectors/merchkit)** — AI-Native Product Catalog (PIM / PXM / Product Feed / Agentic Commerce Optimization) · by Merchkit · added September 2026
+- **[Fulfil](https://claude.com/marketplace/connectors/fulfil)** — Ask questions and get work done in Fulfil, the ERP for growing e-commerce brands: orders, inventory, fulfillment, EDI and accounting. · by Fulfil · added August 2026
+- **[Paybooc](https://claude.com/marketplace/connectors/paybooc-shopping-rewards)** — Paybooc Shopping Rewards links and reward rates for partner online stores · by BC Card Co., Ltd. · added August 2026
+- **[Subtotal: For Brands](https://claude.com/marketplace/connectors/subtotal)** — Ask questions about the verified retail purchases your customers share with your brand, and manage which retailers appear in Subtotal Link. · by Subtotal · added October 2026
+- **[dealpuffin](https://claude.com/marketplace/connectors/dealpuffin)** — Saas coupon marketplace for early adopters · by Dealpuffun · added November 2026
+- **[Salesforce - Beta](https://claude.com/marketplace/connectors/salesforce-headless-360)** — Sell, serve, and operate at scale with Salesforce. · by Salesforce · added August 2026

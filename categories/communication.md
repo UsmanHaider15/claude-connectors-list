@@ -1,0 +1,121 @@
+# Communication connectors for Claude
+
+115 connectors whose page on Claude's public marketplace lists **Communication**, in the directory's own order. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category)
+
+- **[Gmail](https://claude.com/marketplace/connectors/gmail)** — Draft replies, summarize threads, & search your inbox · by Google · added March 2026
+- **[Microsoft 365](https://claude.com/marketplace/connectors/microsoft-365)** — Connect your Outlook mail, calendar, and files to Claude · by Anthropic · added November 2025
+- **[Slack](https://claude.com/marketplace/connectors/slack)** — Send messages, create canvases, and fetch Slack data · by Slack · added November 2025
+- **[Granola](https://claude.com/marketplace/connectors/granola)** — The AI notepad for meetings, now in Claude. Ask about your notes, transcripts and meeting context. · by Granola · added January 2026
+- **[Metricool Social Media Management](https://claude.com/marketplace/connectors/metricool-social-media-management)** — Schedule posts, analyze, and manage social media with AI · by Metricool · added June 2026
+- **[Asana](https://claude.com/marketplace/connectors/asana)** — Connect to Asana to coordinate tasks, projects, and goals · by Asana · added November 2025
+- **[ClickUp](https://claude.com/marketplace/connectors/clickup)** — Project management & collaboration for teams & agents · by ClickUp · added January 2026
+- **[Miro](https://claude.com/marketplace/connectors/miro)** — Access and create new content on Miro boards · by Miro · added February 2026
+- **[Zapier](https://claude.com/marketplace/connectors/zapier)** — Automate workflows across 10k+ apps. Run one-off actions or build automations with triggers and actions for Facebook Lead Ads, Typeform, LinkedIn, Instagram, YouTube, Google Ads, Telegram, webhooks. · by Zapier · added November 2025
+- **[Wispr Flow](https://claude.com/marketplace/connectors/wispr-flow)** — Your meetings, notes, and tasks from Wispr Flow — now native context for Claude. · by Wispr Flow · added June 2026
+- **[Fireflies](https://claude.com/marketplace/connectors/fireflies)** — Analyze and generate insights from meeting transcripts · by Fireflies AI Corp · added November 2025
+- **[Klaviyo](https://claude.com/marketplace/connectors/klaviyo)** — Report, strategize & create with real-time Klaviyo data · by Klaviyo · added January 2026
+- **[Intercom](https://claude.com/marketplace/connectors/intercom)** — Access to Intercom data for better customer insights · by Intercom · added November 2025
+- **[Ahrefs](https://claude.com/marketplace/connectors/ahrefs)** — SEO & AI search analytics · by Ahrefs Pte. Ltd. · added January 2026
+- **[Buffer](https://claude.com/marketplace/connectors/buffer)** — Plan, schedule and analyze your social media posts · by Buffer · added August 2026
+- **[Resend](https://claude.com/marketplace/connectors/resend)** — Email for developers. The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale. · by Resend · added July 2026
+- **[Pipedrive](https://claude.com/marketplace/connectors/pipedrive-mcp)** — Find deals, update records, manage activities and work with your live CRM data using natural language. · by Pipedrive · added August 2026
+- **[Smartsheet](https://claude.com/marketplace/connectors/smartsheet)** — Analyze and manage Smartsheet data with Claude · by Smartsheet Inc. · added January 2026
+- **[ZoomInfo](https://claude.com/marketplace/connectors/zoominfo)** — Find prospects. Research accounts. Enrich buyers with verified B2B data. Act on intent signals. · by ZoomInfo Technologies Inc. · added November 2025
+- **[Bird](https://claude.com/marketplace/connectors/bird)** — Send email, SMS, and WhatsApp, place calls, verify users, and run your agent's inbox · by Bird · added August 2026
+- **[Speko](https://claude.com/marketplace/connectors/speko)** — Make phone calls, transcribe audio, and narrate text. · by Speko · added August 2026
+- **[AWS MCP](https://claude.com/marketplace/connectors/aws-mcp)** — Give agents secure access to AWS via MCP · by Amazon Web Services · added August 2026
+- **[Read AI – AI Meeting Notes, Transcripts & Summaries](https://claude.com/marketplace/connectors/read-ai)** — Meeting notes, transcripts & action items in Claude · by Read AI · added May 2026
+- **[Superhuman Mail](https://claude.com/marketplace/connectors/superhuman-mail)** — The best email & calendar assistant for Gmail & Outlook · by Superhuman Mail · added April 2026
+- **[Typefully - Social Media Scheduler](https://claude.com/marketplace/connectors/typefully)** — Social media scheduler for great writing on X (Twitter), LinkedIn, Substack, Threads, Bluesky, and Mastodon. · by Typefully · added September 2026
+- **[MailerLite](https://claude.com/marketplace/connectors/mailerlite)** — Turn Claude into your email marketing assistant · by MailerLite · added March 2026
+- **[Fellow.ai](https://claude.com/marketplace/connectors/fellow-ai)** — Chat with your meetings to uncover actionable insights · by Fellow.ai · added November 2025
+- **[Scriptivox](https://claude.com/marketplace/connectors/scriptivox)** — Transcribe meetings, interviews, podcasts and videos into accurate text with speaker labels, then turn them into minutes, show notes or subtitles. · by Scriptivox · added October 2026
+- **[Kit](https://claude.com/marketplace/connectors/kit-mcp)** — Email marketing for creators. Analyze newsletter performance, draft and schedule emails, manage subscribers and tags, and build sequences. · by Kit, Inc. · added August 2026
+- **[Quo](https://claude.com/marketplace/connectors/quo)** — Surface call insights and missed opportunities · by Quo · added April 2026
+- **[Zoho Desk](https://claude.com/marketplace/connectors/zoho-desk)** — Zoho Desk MCP for Customer Support Automation · by Zoho · added March 2026
+- **[AgentMail](https://claude.com/marketplace/connectors/agentmail)** — Email inboxes for AI agents · by AgentMail, Inc. · added June 2026
+- **[Zoho Mail](https://claude.com/marketplace/connectors/zohomail)** — Zoho Mail MCP Server lets AI assistants access and manage emails using natural language. · by Zoho Corporation · added September 2026
+- **[Evernote](https://claude.com/marketplace/connectors/evernote)** — Connect Evernote to search, edit, and organize your notes, create new ones, and bring your knowledge into every conversation. · by Evernote · added August 2026
+- **[Pylon](https://claude.com/marketplace/connectors/pylon)** — Search and manage Pylon support issues · by Pylon · added March 2026
+- **[Customer.io](https://claude.com/marketplace/connectors/customer-io)** — Create automations, segments, and emails, analyze campaign performance, and manage customer data in your Customer.io workspace. · by Customer.io · added February 2026
+- **[tl;dv - AI Note Taker & Meeting Recorder: Transcripts, Summaries & Meeting Minutes](https://claude.com/marketplace/connectors/tldv)** — Meeting transcripts, notes & action items in Claude · by tldx solutions GmbH · added May 2026
+- **[Twilio](https://claude.com/marketplace/connectors/twilio)** — Build powerful communications and customer engagement · by Twilio · added May 2026
+- **[ActiveCampaign](https://claude.com/marketplace/connectors/activecampaign)** — Create and send campaigns, build automations, automate reporting, and analyze performance · by ActiveCampaign · added November 2025
+- **[Fastmail](https://claude.com/marketplace/connectors/fastmail)** — An MCP server for Fastmail customers and accounts · by Fastmail · added July 2026
+- **[Moda - Slides and Designs](https://claude.com/marketplace/connectors/moda)** — Fully editable PowerPoints, Meta ads, motion graphics & social. · by Moda · added August 2026
+- **[Tella](https://claude.com/marketplace/connectors/tella)** — Edit, polish, and publish your Tella videos by chatting with Claude. · by Tella · added August 2026
+- **[Circleback](https://claude.com/marketplace/connectors/circleback)** — Search and access context from meetings · by Circleback · added January 2026
+- **[Jobber](https://claude.com/marketplace/connectors/jobber)** — Get answers and take action with context from your Jobber account · by Jobber · added August 2026
+- **[DeepL](https://claude.com/marketplace/connectors/deepl)** — Translate text and documents across 100+ languages, with your preferred styles applied · by DeepL · added June 2026
+- **[Riverside](https://claude.com/marketplace/connectors/riverside)** — Prep, edit, clip, and publish your videos and podcasts · by Riverside · added August 2026
+- **[MyChatBot](https://claude.com/marketplace/connectors/mychatbot)** — Build and run an AI sales agent for your business · by MyChatBot Corp · added July 2026
+- **[Taplio](https://claude.com/marketplace/connectors/taplio)** — Run your LinkedIn by talking to Claude. Schedule content, pull inspiration from 5M+ viral posts, and get your analytics as plain answers. · by Taplio · added September 2026
+- **[Inkbox](https://claude.com/marketplace/connectors/inkbox)** — Email, SMS, iMessage, and WhatsApp for AI agents · by Inkbox · added August 2026
+- **[Sent](https://claude.com/marketplace/connectors/sent)** — Send and manage customer messages across SMS, WhatsApp, and RCS. Build and manage production messaging agents and workflows. · by Sent, Inc. · added August 2026
+- **[Braze](https://claude.com/marketplace/connectors/braze)** — Braze Marketers can use this connector to answer questions, analyze trends, and provide insights. · by Braze Inc · added August 2026
+- **[Tineo](https://claude.com/marketplace/connectors/tineo)** — Connect Tineo to Claude to review trips, flights, hotels and activities, and add or update itinerary details. Organize and share plans with friends in Tineo. · by Tineo LLC · added September 2026
+- **[RingCentral Chat](https://claude.com/marketplace/connectors/ringcentral-chat)** — Stay on top of team communications and collaborate in RingCentral Team Chat directly within Claude. · by RingCentral, Inc. · added August 2026
+- **[SuperMe](https://claude.com/marketplace/connectors/superme)** — Think it through with the people who’ve done the work. SuperMe brings perspectives from top operator profiles across product, growth, and marketing. Ask for advice, ideas, or feedback, and you’ll see constructive pushback, key context, and relevant trade-offs debated in real time by the actual people who’ve done the work—not just a single, summarized chat response. · by SuperMe · added August 2026
+- **[RingCentral Phone](https://claude.com/marketplace/connectors/ringcentral-phone)** — Calls, SMS, and voicemail · by RingCentral, Inc. · added October 2026
+- **[Zip](https://claude.com/marketplace/connectors/zip)** — Look up purchase requests, approvals, vendors, purchase orders and invoices in Zip, the AI for Procurement platform, directly from Claude. · by Zip · added October 2026
+- **[Brandfetch](https://claude.com/marketplace/connectors/brandfetch)** — Make everything Claude creates on-brand · by Brandfetch · added June 2026
+- **[Greenhouse](https://claude.com/marketplace/connectors/greenhouse)** — Connect Claude to Greenhouse. Search, analyze and update candidates, applications, jobs, interviews, scorecards, offers and more in plain language. · by Greenhouse Software, Inc. · added October 2026
+- **[Seamless](https://claude.com/marketplace/connectors/seamless)** — Find leads and automate outreach · by Seamless · added June 2026
+- **[OneSignal](https://claude.com/marketplace/connectors/onesignal)** — Agentic access to OneSignal’s customer engagement platform for messaging, users, and analytics. · by OneSignal · added June 2026
+- **[Webex for Claude](https://claude.com/marketplace/connectors/webex-suite)** — Access your Webex meetings, messaging, and Vidcast content securely in Claude. · by Cisco Systems, Inc. · added September 2026
+- **[Jetpost](https://claude.com/marketplace/connectors/jetpost)** — Send messages, notes, and docs to your team, email anyone, and share memory and context across Claude, ChatGPT, and other AI tools. Collaborate, hand off work, and stay in sync. · by Jetpost · added October 2026
+- **[Webex Meetings](https://claude.com/marketplace/connectors/webex-meetings)** — AI-powered workflows for Webex meetings · by Cisco Systems, Inc · added June 2026
+- **[Attentive](https://claude.com/marketplace/connectors/attentive)** — Attentive, inside the AI tools you already use. · by Attentive · added October 2026
+- **[Allo](https://claude.com/marketplace/connectors/allo)** — Send SMS, pull transcripts, and manage CRM contacts · by The Mobile-First Company · added September 2026
+- **[Frontify](https://claude.com/marketplace/connectors/frontify)** — Access your brand guidelines, assets and creative templates · by Frontify · added July 2026
+- **[Jitter](https://claude.com/marketplace/connectors/jitter)** — Turn your ideas and context into on-brand motion videos, fully editable in Jitter. · by Jitter · added October 2026
+- **[ThunderPhone](https://claude.com/marketplace/connectors/thunderphone)** — Build, test and run AI phone agents from Claude: create agents, get numbers, place calls, run test suites and campaigns, and review recordings and transcripts. · by ThunderPhone · added September 2026
+- **[Beautiful.ai MCP](https://claude.com/marketplace/connectors/beautiful-ai-v2)** — Build and edit presentations · by Beautiful.ai · added November 2026
+- **[Restream](https://claude.com/marketplace/connectors/restream)** — Create and manage live streams on 30+ destinations · by Restream · added June 2026
+- **[AgentPhone](https://claude.com/marketplace/connectors/agentphone)** — Phone numbers for AI Agents · by AgentPhone · added August 2026
+- **[Send](https://claude.com/marketplace/connectors/send)** — Create HTML in Claude. Share it with Send. · by Send · added April 2026
+- **[Meltwater](https://claude.com/marketplace/connectors/meltwater)** — Search and analyze billions of news articles and social posts · by Meltwater · added June 2026
+- **[Brightdeck](https://claude.com/marketplace/connectors/brightdeck-ai)** — Create presentations and slides, compatible with PowerPoint · by Brightdeck · added August 2026
+- **[Hive](https://claude.com/marketplace/connectors/hive)** — Manage projects, tasks, approvals, resources, and customer work in Hive. · by Hive · added August 2026
+- **[Nutshell CRM](https://claude.com/marketplace/connectors/nutshell-crm)** — Connect Claude to Nutshell CRM to search leads, contacts, and companies, pull sales reports, and review deal timelines - all without leaving chat. · by Nutshell · added August 2026
+- **[Day AI](https://claude.com/marketplace/connectors/day-ai)** — Know everything about your prospects & customers with CRMx · by Day AI · added November 2025
+- **[ClickFunnels](https://claude.com/marketplace/connectors/clickfunnels)** — Connect Claude to ClickFunnels to view, create, and update your funnels, contacts, courses, and store data. · by ClickFunnels · added July 2026
+- **[Crossbeam](https://claude.com/marketplace/connectors/crossbeam)** — Explore partner data and ecosystem insights in Claude · by Crossbeam · added November 2025
+- **[viaNexus vAST](https://claude.com/marketplace/connectors/vianexus-vast)** — Power AI workflows with viaNexus: a financial data marketplace delivering prices, news, fundamentals, and global macro economic data directly from trusted provider partners. · by viaNexus
+- **[Richpanel AI](https://claude.com/marketplace/connectors/richpanel-ai)** — Run your Richpanel helpdesk and AI support agent from Claude. · by Richpanel Inc · added August 2026
+- **[Flexport](https://claude.com/marketplace/connectors/flexport)** — Make global trade so easy that there will be more of it. · by Flexport Inc · added September 2026
+- **[ngrok](https://claude.com/marketplace/connectors/ngrok-mcp)** — Put your apps, APIs, agents and devices online securely: add login, block bad traffic, debug every request. · by ngrok · added November 2026
+- **[Zoho Desk](https://claude.com/marketplace/connectors/zohodesk)** — Zoho Desk MCP Server lets AI assistants access and manage customer support data using natural language. · by Zoho Corporation · added September 2026
+- **[Tana](https://claude.com/marketplace/connectors/tana)** — Your meetings, decisions, and docs as Claude context. · by Tana Labs, Inc. · added August 2026
+- **[Chatbase](https://claude.com/marketplace/connectors/chatbase)** — Official MCP server for your AI customer support chatbot and help desk: work tickets, fix wrong answers, update knowledge, review conversations, leads and calls. · by Chatbase · added September 2026
+- **[Reply.io MCP for Claude](https://claude.com/marketplace/connectors/reply-io-mcp-for-claude)** — Run your Reply.io outreach from Claude: build sequences, manage contacts, approve Jason AI SDR drafts, and track performance. · by Reply.io · added October 2026
+- **[bolna](https://claude.com/marketplace/connectors/bolna)** — Manage Bolna voice AI agents and review call history and transcripts from Claude. · by Bolna · added July 2026
+- **[WeTransfer](https://claude.com/marketplace/connectors/wetransfer)** — Send files from your chat via WeTransfer — get a shareable link or email them to recipients, using your own WeTransfer account. · by WeTransfer · added July 2026
+- **[Voyado Customer Engagement](https://claude.com/marketplace/connectors/voyado-customer-engagement)** — Access, analyze and build with your Voyado Customer Engagement data · by Voyado · added September 2026
+- **[Morning Consult](https://claude.com/marketplace/connectors/morning-consult)** — Global market intelligence: brands, economy & politics · by Morning Consult · added September 2026
+- **[Salesflare](https://claude.com/marketplace/connectors/salesflare)** — Manage and explore your CRM in Claude · by Salesflare · added July 2026
+- **[Zoho Show](https://claude.com/marketplace/connectors/zoho-show)** — Create, edit and manage presentation decks · by Zoho · added July 2026
+- **[RIA Sign](https://claude.com/marketplace/connectors/ria-sign)** — Electronic document signing via WhatsApp · by RIA · added September 2026
+- **[Infobip Documentation](https://claude.com/marketplace/connectors/infobip-documentation)** — Search and browse Infobip docs from Claude · by Infobip · added July 2026
+- **[Flipsnack](https://claude.com/marketplace/connectors/flipsnack)** — Find, create, update, share, embed, and get analytics for the flipbooks in your Flipsnack account. · by Flipsnack · added October 2026
+- **[Infobip Message](https://claude.com/marketplace/connectors/infobip-message)** — Send SMS, RCS, MMS, and Viber messages through Infobip in Claude · by Infobip · added August 2026
+- **[Meridian AI](https://claude.com/marketplace/connectors/meridian-ai)** — Query your deals, companies, documents, and more. · by Meridian AI · added June 2026
+- **[Darwinbox](https://claude.com/marketplace/connectors/darwinbox-mcp)** — Apply leave, track attendance, manage hiring and onboarding, file expenses and more in Darwinbox with your existing Darwinbox permissions. · by Darwinbox · added October 2026
+- **[Docfarm](https://claude.com/marketplace/connectors/docfarm)** — Host, share, track and collaborate on anything you build with AI · by Docfarm · added July 2026
+- **[Perspective AI](https://claude.com/marketplace/connectors/perspective-ai)** — An AI Concierge that turns forms into conversations · by Perspective AI · added June 2026
+- **[Ambiguous](https://claude.com/marketplace/connectors/ambiguous)** — The workspace built for human-AI collaboration. 17 productivity apps reimagined so work flows between your team and agents. · by Ambiguous · added September 2026
+- **[Synthflow](https://claude.com/marketplace/connectors/synthflow)** — Build and manage AI voice agents from chat · by Synthflow.ai · added July 2026
+- **[Geekbot](https://claude.com/marketplace/connectors/geekbot)** — Run standups and polls · by Geekbot · added July 2026
+- **[Polly](https://claude.com/marketplace/connectors/polly)** — Create polls, surveys, standups, Q&A, and more without leaving Claude · by Polly · added September 2026
+- **[Cloverleaf](https://claude.com/marketplace/connectors/cloverleaf)** — Bring Cloverleaf's personality insights into Claude to understand how you and your colleagues work together, and get coaching grounded in real assessment data, not generic advice. · by Cloverleaf · added June 2026
+- **[LeanData MCP](https://claude.com/marketplace/connectors/leandata-mcp)** — Connect Claude to LeanData to administer pools, manage meetings, and audit routing. · by LeanData · added August 2026
+- **[Cora](https://claude.com/marketplace/connectors/cora)** — Query all your customer data. Prep for every meeting. Run agents that do the work. · by Cora AI, Inc · added August 2026
+- **[Saily](https://claude.com/marketplace/connectors/saily)** — Browse and buy eSIM data plans for 190+ countries · by Nord Security · added July 2026
+- **[Popcorn](https://claude.com/marketplace/connectors/popcorn-mcp)** — Connect AI agents to your Popcorn phone service to read voicemails and make calls on your behalf. · by Popcorn Labs, Inc · added October 2026
+- **[Oneteam](https://claude.com/marketplace/connectors/oneteam)** — The modern Employee Experience platform to connect, train, and retain the people who represent your brand every day. · by Oneteam · added July 2026
+- **[Astravue App](https://claude.com/marketplace/connectors/astravue)** — Manage projects, tasks, and team workload in one place · by Astravue · added July 2026
+- **[RSVPify](https://claude.com/marketplace/connectors/rsvpify)** — Run your event operations in RSVPify, end-to-end · by RSVPify Inc. · added September 2026
+- **[Pinelabs one](https://claude.com/marketplace/connectors/pinelabs-one)** — View transactions, settlements, stores, POS support, and PineAI workflows from your Pine Labs One merchant account. · by PineLabs · added September 2026
+- **[Bota](https://claude.com/marketplace/connectors/bota)** — Search, read and play back your Bota recordings and transcripts in Claude · by Bota · added October 2026

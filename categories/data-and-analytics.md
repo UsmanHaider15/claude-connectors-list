@@ -1,0 +1,356 @@
+# Data & analytics connectors for Claude
+
+350 connectors whose page on Claude's public marketplace lists **Data & analytics**, in the directory's own order. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category)
+
+- **[Google Drive](https://claude.com/marketplace/connectors/google-drive)** — Search, read, and upload files instantly · by Google · added March 2026
+- **[Supabase](https://claude.com/marketplace/connectors/supabase)** — Manage databases, authentication, and storage · by Supabase · added January 2026
+- **[vidIQ](https://claude.com/marketplace/connectors/vidiq)** — Research and create for YouTube, Instagram & TikTok · by vidIQ · added August 2026
+- **[Metricool Social Media Management](https://claude.com/marketplace/connectors/metricool-social-media-management)** — Schedule posts, analyze, and manage social media with AI · by Metricool · added June 2026
+- **[Firecrawl](https://claude.com/marketplace/connectors/firecrawl)** — Search and extract web data · by Firecrawl · added July 2026
+- **[Windsor.ai](https://claude.com/marketplace/connectors/windsor-ai)** — Instagram, Meta Ads, Google Ads, Google Analytics, Google Search Console, Google Business Profile, YouTube, TikTok, LinkedIn & 350+ sources. Report on them and manage ads and posts. · by Windsor.ai · added January 2026
+- **[Airtable](https://claude.com/marketplace/connectors/airtable)** — Bring your structured data to Claude · by Airtable · added February 2026
+- **[Zapier](https://claude.com/marketplace/connectors/zapier)** — Automate workflows across 10k+ apps. Run one-off actions or build automations with triggers and actions for Facebook Lead Ads, Typeform, LinkedIn, Instagram, YouTube, Google Ads, Telegram, webhooks. · by Zapier · added November 2025
+- **[\[Retiring\] Intuit QuickBooks](https://claude.com/marketplace/connectors/quickbooks)** — Retiring January 2027. Send QuickBooks invoices, estimates, payment links; get reports, bills, customers, leads, payroll, benchmarks and loans. Move to Intuit QuickBooks to keep working in Claude. · by Intuit QuickBooks · added March 2026
+- **[Google Cloud BigQuery](https://claude.com/marketplace/connectors/bigquery)** — BigQuery: Advanced analytical insights for agents · by Google · added January 2026
+- **[Consensus](https://claude.com/marketplace/connectors/consensus)** — Explore scientific research · by Consensus · added February 2026
+- **[Apollo.io](https://claude.com/marketplace/connectors/apollo)** — Find leads by hiring and funding signals, enrich contacts, and manage outreach sequences · by Apollo.io · added February 2026
+- **[Supermetrics Marketing Analytics](https://claude.com/marketplace/connectors/supermetrics)** — Analyze & manage ad campaigns & social. PPC, SEO, ecommerce & social media analytics. Google Ads, Meta Ads, Facebook Ads, TikTok Ads, LinkedIn Ads, Instagram, Google Analytics, Search Console & more · by Supermetrics · added February 2026
+- **[Windsor.ai for Social Media](https://claude.com/marketplace/connectors/windsor-ai-for-social-media)** — Analyze and post organic social content across Instagram, Facebook, TikTok, YouTube, LinkedIn, Threads and Google Business Profile. Reply to comments and reviews, update videos and listings. · by Windsor.ai · added September 2026
+- **[Snowflake](https://claude.com/marketplace/connectors/snowflake)** — Retrieve both structured and unstructured data · by Snowflake · added November 2025
+- **[Box](https://claude.com/marketplace/connectors/box)** — Search, edit and get insights on your Box content · by Box · added November 2025
+- **[Klaviyo](https://claude.com/marketplace/connectors/klaviyo)** — Report, strategize & create with real-time Klaviyo data · by Klaviyo · added January 2026
+- **[Semrush](https://claude.com/marketplace/connectors/semrush)** — SEO, keyword research, competitor analysis, traffic and market analytics, backlink analysis, domain analysis, and PPC · by Semrush Holdings, Inc. · added May 2026
+- **[athletedata](https://claude.com/marketplace/connectors/athletedata)** — Connect Garmin, WHOOP, Oura, Apple Health and 40+ apps so Claude can analyse your training, sleep and HRV and send workouts straight to your watch. · by HealthspanOS AG · added September 2026
+- **[Make](https://claude.com/marketplace/connectors/make)** — Build Make automations and AI Agents from Claude · by Make · added January 2026
+- **[Ahrefs](https://claude.com/marketplace/connectors/ahrefs)** — SEO & AI search analytics · by Ahrefs Pte. Ltd. · added January 2026
+- **[Buffer](https://claude.com/marketplace/connectors/buffer)** — Plan, schedule and analyze your social media posts · by Buffer · added August 2026
+- **[NetSuite](https://claude.com/marketplace/connectors/oracle-netsuite)** — Connect Claude to NetSuite data for analysis & insights · by Oracle NetSuite · added November 2025
+- **[Alpha Vantage MCP Server](https://claude.com/marketplace/connectors/alpha-vantage)** — Stock market data: stocks, options, fundamentals, earnings, SEC filings, indices, news, exchange rates, commodities, and other trading signals to power your quantitative finance workflow · by Alpha Vantage Inc · added June 2026
+- **[Resend](https://claude.com/marketplace/connectors/resend)** — Email for developers. The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale. · by Resend · added July 2026
+- **[Pipedrive](https://claude.com/marketplace/connectors/pipedrive-mcp)** — Find deals, update records, manage activities and work with your live CRM data using natural language. · by Pipedrive · added August 2026
+- **[Amplitude](https://claude.com/marketplace/connectors/amplitude)** — Search, access, and get insights on your Amplitude data · by Amplitude · added November 2025
+- **[Neon](https://claude.com/marketplace/connectors/neon)** — Postgres, Object Storage, Managed Better Auth, and more · by Neon (A Databricks, Inc. company) · added August 2026
+- **[Tally](https://claude.com/marketplace/connectors/tally)** — Create beautiful forms · by Tally Forms · added July 2026
+- **[ZoomInfo](https://claude.com/marketplace/connectors/zoominfo)** — Find prospects. Research accounts. Enrich buyers with verified B2B data. Act on intent signals. · by ZoomInfo Technologies Inc. · added November 2025
+- **[Parallel Search](https://claude.com/marketplace/connectors/parallel-search)** — Web search with citations. Fact-check claims, find original sources, and extract quotes from web pages. · by Parallel Web Systems
+- **[Jotform](https://claude.com/marketplace/connectors/jotform)** — Create forms, surveys, quizzes & analyze submissions · by Jotform · added November 2025
+- **[Gong](https://claude.com/marketplace/connectors/gong)** — Gong MCP Server · by Gong · added August 2026
+- **[AWS MCP](https://claude.com/marketplace/connectors/aws-mcp)** — Give agents secure access to AWS via MCP · by Amazon Web Services · added August 2026
+- **[Clay](https://claude.com/marketplace/connectors/clay)** — Find prospects. Research accounts. Personalize outreach · by Clay · added January 2026
+- **[Mixpanel](https://claude.com/marketplace/connectors/mixpanel)** — Analyze, query, and manage your Mixpanel data · by Mixpanel · added March 2026
+- **[TinyFish](https://claude.com/marketplace/connectors/tinyfish)** — Browser automation, web scraping, web search and fetch via a cloud browser agent: automate websites, log in to portals, submit forms, scrape social media, listings, prices, reviews, monitor changes. · by TinyFish Inc. · added June 2026
+- **[Metabase](https://claude.com/marketplace/connectors/metabase)** — Query and explore your Metabase data · by Metabase · added May 2026
+- **[Ubersuggest](https://claude.com/marketplace/connectors/ubersuggest-by-neil-patel)** — Keyword research, competitor analysis, backlinks, site audits and AI search visibility — powered by Ubersuggest. · by Ubersuggest · added July 2026
+- **[Typefully - Social Media Scheduler](https://claude.com/marketplace/connectors/typefully)** — Social media scheduler for great writing on X (Twitter), LinkedIn, Substack, Threads, Bluesky, and Mastodon. · by Typefully · added September 2026
+- **[SciSpace](https://claude.com/marketplace/connectors/scispace)** — Search 280M+ research papers for literature reviews, then build evidence tables with AI columns for methods, results, limitations and datasets · by SciSpace
+- **[Egnyte](https://claude.com/marketplace/connectors/egnyte)** — Securely search and analyze your Egnyte content · by Egnyte, Inc. · added November 2025
+- **[Twelve Data](https://claude.com/marketplace/connectors/twelvedata)** — Real-time prices, 100+ technical indicators, and fundamentals for stocks, forex, crypto, and ETFs — ask in plain English, no API knowledge needed. · by Twelve Data · added June 2026
+- **[Bigdata.com](https://claude.com/marketplace/connectors/bigdata)** — Financial news, SEC filings, earnings call transcripts, fundamentals, sentiment, market data and stock research for AI, with every answer cited. The sources that move markets. · by RavenPack · added February 2026
+- **[ServiceNow](https://claude.com/marketplace/connectors/servicenow)** — Trigger, automate, and orchestrate enterprise workflows · by ServiceNow
+- **[Tavily](https://claude.com/marketplace/connectors/tavily)** — Connect your AI agents to the web · by Tavily · added March 2026
+- **[Hevy](https://claude.com/marketplace/connectors/hevy)** — Hevy is a mobile app for tracking gym workouts. Analyse your workouts, build programs and save them to Hevy. · by Hevy Studios S.L. · added July 2026
+- **[Adspirer Social Ads](https://claude.com/marketplace/connectors/adspirer-social-ads)** — Paid social agent for Meta Ads (Facebook & Instagram) and TikTok Ads — researches competitor ads, plans, launches (paused) and autonomously runs your social advertising campaigns. · by Adspirer · added October 2026
+- **[Omni Analytics](https://claude.com/marketplace/connectors/omni-analytics)** — Ask questions about your business through Omni's semantic model · by Omni Analytics · added March 2026
+- **[OpenAlex](https://claude.com/marketplace/connectors/openalex)** — Search 250M+ research papers, citations and authors · by OurResearch · added September 2026
+- **[Kit](https://claude.com/marketplace/connectors/kit-mcp)** — Email marketing for creators. Analyze newsletter performance, draft and schedule emails, manage subscribers and tags, and build sequences. · by Kit, Inc. · added August 2026
+- **[alphaXiv](https://claude.com/marketplace/connectors/alphaxiv)** — Fast search and full-text access over arXiv pre-prints · by alphaXiv · added June 2026
+- **[Sigma](https://claude.com/marketplace/connectors/sigma)** — Query, search, and explore your data with Sigma · by Sigma Computing · added April 2026
+- **[PitchBook Premium](https://claude.com/marketplace/connectors/pitchbook)** — PitchBook data, embedded in the way you work. · by PitchBook · added November 2025
+- **[Grafana Cloud](https://claude.com/marketplace/connectors/grafana-cloud)** — Query metrics, logs, and traces and manage dashboards and alerts · by Grafana Labs · added October 2026
+- **[AnythingMCP](https://claude.com/marketplace/connectors/anythingmcp)** — Connect Claude to SAP, weclapp, DATEV, Odoo, Etsy, Shopware, Billbee, Sendcloud, Deutsche Bahn, Telegram, Bundesbank & 180+ business APIs — or turn any REST, SOAP, GraphQL or SQL API into MCP tools. · by helpcode.ai · added September 2026
+- **[Microsoft Dataverse](https://claude.com/marketplace/connectors/dataverse)** — Query, create, update, and search your Dataverse data · by Microsoft · added June 2026
+- **[beehiiv](https://claude.com/marketplace/connectors/beehiiv)** — Connect your beehiiv workspace to draft, design, analyze, and more. · by beehiiv · added August 2026
+- **[Financial Datasets](https://claude.com/marketplace/connectors/financial-datasets)** — Access stock market data · by Financial Datasets, Inc. · added September 2026
+- **[mcp.betterstack.com](https://claude.com/marketplace/connectors/betterstack)** — Better Stack plugin for Claude: observability for AI agents (logs, metrics, dashboards, uptime, incidents). · by Better Stack, Inc. · added September 2026
+- **[Customer.io](https://claude.com/marketplace/connectors/customer-io)** — Create automations, segments, and emails, analyze campaign performance, and manage customer data in your Customer.io workspace. · by Customer.io · added February 2026
+- **[Vanta](https://claude.com/marketplace/connectors/vanta)** — Connect to Vanta's trust management platform · by Vanta Inc · added September 2026
+- **[tl;dv - AI Note Taker & Meeting Recorder: Transcripts, Summaries & Meeting Minutes](https://claude.com/marketplace/connectors/tldv)** — Meeting transcripts, notes & action items in Claude · by tldx solutions GmbH · added May 2026
+- **[ClickHouse](https://claude.com/marketplace/connectors/clickhouse)** — Query and explore your ClickHouse Cloud data · by ClickHouse
+- **[Coralogix](https://claude.com/marketplace/connectors/coralogix)** — Explore and debug your Coralogix observability data · by Coralogix · added June 2026
+- **[New Relic](https://claude.com/marketplace/connectors/newrelic)** — Query observability data, triage incidents, and analyze telemetry in Claude. · by New Relic · added October 2026
+- **[Crustdata](https://claude.com/marketplace/connectors/crustdata)** — People search for sales prospecting, lead generation, recruiting and candidate sourcing: find B2B contacts, companies and job postings, or enrich a LinkedIn profile URL with contact data. · by Crustdata
+- **[Meridian Connector for QuickBooks](https://claude.com/marketplace/connectors/meridian-connector-for-quickbooks)** — Make changes to QuickBooks Online from within Claude. · by Pilot.com, Inc. · added July 2026
+- **[AdWhispr Ads](https://claude.com/marketplace/connectors/adwhispr-ads)** — Research any brand's live Facebook and TikTok ads, find your real competitors, and launch campaigns on Google, TikTok, and Meta from chat. · by AdWhispr · added July 2026
+- **[PocketSmith Complete Access](https://claude.com/marketplace/connectors/pocketsmith-complete-access)** — Search and categorise transactions, track your budgets and analyse spending trends, forecast your net worth and monitor your cashflow! Work with your live PocketSmith data in plain language. · by PocketSmith Ltd · added August 2026
+- **[Helium 10](https://claude.com/marketplace/connectors/helium-10)** — Access your Helium 10 data directly in Claude · by Helium 10 · added July 2026
+- **[Pendo](https://claude.com/marketplace/connectors/pendo)** — Connect to Pendo for product and user insights · by Pendo · added January 2026
+- **[Kajabi](https://claude.com/marketplace/connectors/kajabi)** — Build and grow your Kajabi business with Claude · by Kajabi · added August 2026
+- **[Product Hunt](https://claude.com/marketplace/connectors/product-hunt)** — Explore over a decade of Product Hunt launches, compare tools using community reviews, and discover startups worth researching. Create and manage your own launches in Claude. · by Product Hunt, Inc. · added November 2026
+- **[Windsor.ai for Paid Media](https://claude.com/marketplace/connectors/windsor-ai-for-paid-media)** — Create and manage Google Ads and Meta Ads (Facebook) campaigns, find wasted spend, manage TikTok, LinkedIn, Microsoft (Bing) and Amazon Ads, and report on all your PPC and paid social advertising. · by Windsor.ai · added September 2026
+- **[Nimble](https://claude.com/marketplace/connectors/nimble)** — Real-time web search & extraction for AI agents · by Nimble · added June 2026
+- **[Honeycomb](https://claude.com/marketplace/connectors/honeycomb)** — Query and explore observability data and SLOs · by honeycomb.io · added November 2025
+- **[OpenRush](https://claude.com/marketplace/connectors/openrush)** — SEO and competitor analysis with live search data: keyword research, rank tracking, gap analysis, and site audits · by OpenRush · added July 2026
+- **[Motion Creative Analytics](https://claude.com/marketplace/connectors/motion)** — Analyze your Meta ad creative & competitor ad libraries · by Motion Creative Analytics · added April 2026
+- **[Triple Whale](https://claude.com/marketplace/connectors/triple-whale)** — Analyze your real-time data across every channel · by Triple Whale · added June 2026
+- **[Cloudinary](https://claude.com/marketplace/connectors/cloudinary)** — Manage, transform and deliver your images & videos · by Cloudinary · added November 2025
+- **[MongoDB Atlas](https://claude.com/marketplace/connectors/mongodb-atlas)** — Manage MongoDB Atlas resources and read & write cluster data · by MongoDB · added July 2026
+- **[Adspirer Search Ads](https://claude.com/marketplace/connectors/adspirer-search-ads)** — PPC and paid search agent for Google Ads and Microsoft Advertising (Bing Ads) — does competitor ads research, plans, launches, and autonomously runs your search advertising campaigns. · by Adspirer · added September 2026
+- **[Qlik](https://claude.com/marketplace/connectors/qlik)** — Unlock the power of your trusted data from Qlik · by Qlik · added March 2026
+- **[Mapbox](https://claude.com/marketplace/connectors/mapbox-mcp)** — Live Mapbox geocoding, place search, routing, isochrones and interactive maps. · by Mapbox · added September 2026
+- **[TomTom Maps](https://claude.com/marketplace/connectors/tomtom-maps)** — TomTom maps, routing, geocoding & traffic data · by TomTom · added June 2026
+- **[Fibery](https://claude.com/marketplace/connectors/fibery)** — Build your modular workspace with Claude: describe any process, from roadmaps and CRM to hiring and OKRs, and get it set up in Fibery, a work platform for orgs run by nerds · by Fibery · added June 2026
+- **[FullEnrich](https://claude.com/marketplace/connectors/fullenrich-mcp)** — Find B2B prospects and companies, enrich work emails and phone numbers, and export results. · by FullEnrich · added September 2026
+- **[BambooHR](https://claude.com/marketplace/connectors/bamboohr)** — Look up employees, check time off, run reports, and manage goals and hiring · by BambooHR LLC · added August 2026
+- **[Productive](https://claude.com/marketplace/connectors/productive-io)** — Run projects, tasks, time tracking, budgets, and invoicing in your Productive workspace, straight from chat. · by Productive · added August 2026
+- **[VideoDB](https://claude.com/marketplace/connectors/videodb)** — Watch, search and edit videos with Claude. Find moments by what’s said or shown, then turn them into shareable clips. · by VideoDB · added September 2026
+- **[Peec AI](https://claude.com/marketplace/connectors/peec-ai)** — Analyze your brand's visibility across LLMs · by Peec AI · added April 2026
+- **[Menti](https://claude.com/marketplace/connectors/menti)** — Make Mentimeter presentations · by Mentimeter · added September 2026
+- **[Bitly](https://claude.com/marketplace/connectors/bitly)** — Shorten links, generate QR Codes, and track performance · by Bitly · added January 2026
+- **[Sent](https://claude.com/marketplace/connectors/sent)** — Send and manage customer messages across SMS, WhatsApp, and RCS. Build and manage production messaging agents and workflows. · by Sent, Inc. · added August 2026
+- **[Fullstory](https://claude.com/marketplace/connectors/fullstory)** — Product analytics with receipts. Build segments, compute metrics, and analyze conversions from your Fullstory behavioral data. Then pull the real sessions to back it up. · by Fullstory · added July 2026
+- **[TEXT TO QUANT](https://claude.com/marketplace/connectors/texttoquant)** — Backtest trading strategies written in plain English on real market data, with graded, honesty flagged reports. · by Spekule · added September 2026
+- **[WorkOS](https://claude.com/marketplace/connectors/workos)** — Manage your WorkOS workspace from Claude · by WorkOS · added June 2026
+- **[Amazon Selling Partner](https://claude.com/marketplace/connectors/amazon-selling-partner)** — Amazon Selling Partner MCP · by Amazon · added September 2026
+- **[Files.com](https://claude.com/marketplace/connectors/files-com)** — The Secure File Orchestration Platform · by Files.com · added July 2026
+- **[idealista](https://claude.com/marketplace/connectors/idealista)** — Find properties to buy or rent · by idealista S.A.U. · added August 2026
+- **[Gemini](https://claude.com/marketplace/connectors/gemini-mcp)** — Connect AI assistants to live crypto markets, prediction markets, your trading accounts, all through our secure read-only plugin · by Gemini Space Station, LLC · added August 2026
+- **[SuperMe](https://claude.com/marketplace/connectors/superme)** — Think it through with the people who’ve done the work. SuperMe brings perspectives from top operator profiles across product, growth, and marketing. Ask for advice, ideas, or feedback, and you’ll see constructive pushback, key context, and relevant trade-offs debated in real time by the actual people who’ve done the work—not just a single, summarized chat response. · by SuperMe · added August 2026
+- **[Adspirer Marketing Analytics & Attribution](https://claude.com/marketplace/connectors/adspirer-marketing-analytics-attribution)** — Read-only marketing analytics across Google, Meta, TikTok, LinkedIn, Amazon, Microsoft, ChatGPT and Walmart Ads plus GA4 and Search Console — blended ROAS, attribution and conversion-tracking audits. · by Adspirer · added November 2026
+- **[MotherDuck](https://claude.com/marketplace/connectors/motherduck)** — Get answers from your data · by MotherDuck Corporation · added January 2026
+- **[Belvo MCP](https://claude.com/marketplace/connectors/belvo)** — Understand your finances on your own terms · by Belvo · added October 2026
+- **[Databricks Genie](https://claude.com/marketplace/connectors/databricks)** — Ground your agent in Genie's trusted data insights. · by Databricks · added November 2025
+- **[Claap](https://claude.com/marketplace/connectors/claap)** — Your sales context, inside Claude. Ask about any deal, call or objection and get a sourced answer in seconds. · by Claap · added August 2026
+- **[CData Connect AI](https://claude.com/marketplace/connectors/cdata-connect-ai)** — Managed MCP platform for 350 sources · by CData · added November 2025
+- **[Crunchbase](https://claude.com/marketplace/connectors/crunchbase-mcp)** — Access reliable company data, market signals, and forward-looking predictions to research organizations, compare performance, uncover emerging trends, and make faster, more informed business decisions · by Crunchbase · added August 2026
+- **[Statsig](https://claude.com/marketplace/connectors/statsig)** — Explore experiments, inspect feature flags, and manage Statsig project configuration from Claude. · by Statsig · added November 2026
+- **[Perplexity Computer](https://claude.com/marketplace/connectors/perplexity-computer)** — Hand off Claude dashboards to Perplexity Computer and keep building on them · by Perplexity · added October 2026
+- **[dbt](https://claude.com/marketplace/connectors/dbt)** — Explore, query, and build with dbt projects · by dbt Labs · added June 2026
+- **[Funnel](https://claude.com/marketplace/connectors/funnel)** — Cross-channel marketing analytics across 600+ connectors · by Funnel · added July 2026
+- **[Etherscan](https://claude.com/marketplace/connectors/etherscan)** — Explore wallets, tokens, transactions, contracts, logs, blocks, and gas across 60+ EVM chains with Etherscan · by etherscan · added September 2026
+- **[Vibe Prospecting](https://claude.com/marketplace/connectors/vibeprospecting)** — Vibe Prospecting connects Claude to live B2B company and contact data so users can search, match, enrich, filter, and export prospects at scale. It turns natural-language requests into structured GTM workflows for lead generation, CRM enrichment, company research, executive discovery, and multi-step prospecting automation inside Claude Cowork and Claude Code. · from [explorium-ai/vibeprospecting-plugin](https://github.com/explorium-ai/vibeprospecting-plugin) · Command & skill · added January 2026
+- **[Meridian Connector for Xero](https://claude.com/marketplace/connectors/meridian-connector-for-xero)** — Delegate client accounting work to Meridian Starter from Claude or Cowork. · by Pilot.com, Inc. · added August 2026
+- **[Greenhouse](https://claude.com/marketplace/connectors/greenhouse)** — Connect Claude to Greenhouse. Search, analyze and update candidates, applications, jobs, interviews, scorecards, offers and more in plain language. · by Greenhouse Software, Inc. · added October 2026
+- **[Pigment](https://claude.com/marketplace/connectors/pigment)** — Analyze business data · by Pigment · added January 2026
+- **[Coinversa Pulse](https://claude.com/marketplace/connectors/coinversa-pulse)** — Live crypto, stock, gold & oil trading data from Hyperliquid: see what the best traders and whales are doing on Bitcoin, ETH, the S&P 500 and more · by Coinversaa Incorporated · added September 2026
+- **[Lacuna Research](https://claude.com/marketplace/connectors/lacuna-research)** — Literature search over 2.3M ML and AI papers with full text, author profiles and research directions. · by Tiptree Systems · added October 2026
+- **[Zendesk MCP Bridge](https://claude.com/marketplace/connectors/zendesk-mcp-bridge)** — Triage, investigate, update and report on Zendesk tickets. · by Zendesk, Inc · added November 2026
+- **[Anthropic Economic Index](https://claude.com/marketplace/connectors/economic-index)** — Explore public data on how the world uses Claude · by Anthropic · added July 2026
+- **[Seamless](https://claude.com/marketplace/connectors/seamless)** — Find leads and automate outreach · by Seamless · added June 2026
+- **[Samsara](https://claude.com/marketplace/connectors/samsara-mcp)** — Ask Claude about your fleet and get answers from live Samsara data · by Samsara · added November 2026
+- **[Autosheet](https://claude.com/marketplace/connectors/autosheet)** — Agent for Google Sheets work · by Talarian · added August 2026
+- **[Open Targets](https://claude.com/marketplace/connectors/open-targets)** — Drug target discovery and prioritisation platform · by OpenTargets · added January 2026
+- **[Arca FDA, Trials & PubMed](https://claude.com/marketplace/connectors/arca-life-sciences)** — Free biomedical research and regulatory intelligence: FDA guidance, warning letters, drug labels, device approvals & scientific literature, with original-source citations. No account needed. · by Arca · added November 2026
+- **[Sumo Logic](https://claude.com/marketplace/connectors/sumo-logic)** — Query logs, investigate security insights, search alerts, and manage dashboards across your Sumo Logic environment. · by Sumo Logic · added October 2026
+- **[OneSignal](https://claude.com/marketplace/connectors/onesignal)** — Agentic access to OneSignal’s customer engagement platform for messaging, users, and analytics. · by OneSignal · added June 2026
+- **[LunarCrush](https://claude.com/marketplace/connectors/lunarcrush)** — Add real-time social media data to your searches · by LunarCrush · added January 2026
+- **[docsend.com](https://claude.com/marketplace/connectors/docsend-com)** — Manage data rooms, track engagement, and move deals forward with DocSend in Claude · by Dropbox DocSend · added September 2026
+- **[DevRev](https://claude.com/marketplace/connectors/devrev)** — Search and update your company's knowledge graph · by DevRev · added January 2026
+- **[Contentsquare](https://claude.com/marketplace/connectors/contentsquare)** — Experience analytics platform for digital businesses · by Contentsquare · added April 2026
+- **[Enterpret](https://claude.com/marketplace/connectors/enterpret-wisdom)** — Get answers from unified feedback of your customers. · by Enterpret Inc · added April 2026
+- **[ChartMogul](https://claude.com/marketplace/connectors/chartmogul)** — Analyze subscribers, recurring revenue, and churn · by ChartMogul · added June 2026
+- **[Contract-Factory — Sociétés & SIREN](https://claude.com/marketplace/connectors/contract-factory-siren)** — Infos officielles des entreprises françaises (RNE) · by Contract-Factory · added July 2026
+- **[GLG](https://claude.com/marketplace/connectors/glg)** — Expert intelligence, instantly in your workflow · by Gerson Lehrman Group · added June 2026
+- **[Attentive](https://claude.com/marketplace/connectors/attentive)** — Attentive, inside the AI tools you already use. · by Attentive · added October 2026
+- **[ThoughtSpot Spotter](https://claude.com/marketplace/connectors/thoughtspot-spotter)** — Your AI data analyst, from question to trusted insights · by ThoughtSpot · added May 2026
+- **[Felt Maps](https://claude.com/marketplace/connectors/felt-maps)** — Map and analyze your geospatial data · by Felt Maps · added June 2026
+- **[Zacks Data](https://claude.com/marketplace/connectors/zacks-data)** — Trusted Financial Data from Zacks Investment Research · by Zacks Investment Research · added July 2026
+- **[Viberate music data](https://claude.com/marketplace/connectors/viberate)** — Music industry data inside Claude — artists, tracks, festivals, charts. · by Viberate · added July 2026
+- **[Gem](https://claude.com/marketplace/connectors/gem)** — Access, analyze, and manage your Gem data in Claude · by Gem · added August 2026
+- **[AirOps](https://claude.com/marketplace/connectors/airops)** — Craft content that wins AI search · by AirOps · added January 2026
+- **[Leadfeeder](https://claude.com/marketplace/connectors/leadfeeder)** — Find, enrich, and act on the companies on your site · by Leadfeeder · added June 2026
+- **[Send](https://claude.com/marketplace/connectors/send)** — Create HTML in Claude. Share it with Send. · by Send · added April 2026
+- **[Polar Analytics](https://claude.com/marketplace/connectors/polar-analytics)** — Bring all your data in one place & connect it to Claude · by Polar Analytics · added May 2026
+- **[Juro contracts](https://claude.com/marketplace/connectors/juro)** — Query & work with contracts effortlessly throughout the lifecycle to agree contracts faster. · by Juro · added August 2026
+- **[Nansen](https://claude.com/marketplace/connectors/nansen)** — Crypto and blockchain analytics for tokens, wallets and Smart Money across Ethereum, Solana, Base, Hyperliquid and more. · by Nansen · added September 2026
+- **[Meltwater](https://claude.com/marketplace/connectors/meltwater)** — Search and analyze billions of news articles and social posts · by Meltwater · added June 2026
+- **[Trellis](https://claude.com/marketplace/connectors/trellis)** — Claude for Trial Court Litigators · by Trellis · added May 2026
+- **[Vaisala Xweather](https://claude.com/marketplace/connectors/vaisala-xweather)** — Access real-time, forecast, and historical weather. · by Vaisala Xweather · added July 2026
+- **[Datarails FinanceOS](https://claude.com/marketplace/connectors/datarails-financeos)** — Query and analyze your company's consolidated financial data from Datarails FinanceOS. · by Datarails · added August 2026
+- **[Hive](https://claude.com/marketplace/connectors/hive)** — Manage projects, tasks, approvals, resources, and customer work in Hive. · by Hive · added August 2026
+- **[Nutshell CRM](https://claude.com/marketplace/connectors/nutshell-crm)** — Connect Claude to Nutshell CRM to search leads, contacts, and companies, pull sales reports, and review deal timelines - all without leaving chat. · by Nutshell · added August 2026
+- **[Blaze SQL](https://claude.com/marketplace/connectors/blaze-sql)** — Query SQL Server, Azure SQL, Microsoft Fabric, Azure Synapse, PostgreSQL, MySQL, MariaDB, Oracle, SAP HANA, Redshift & more, with shared context, governance, observability. Works in Claude dashboards. · by BlazeSQL · added July 2026
+- **[Craft.io](https://claude.com/marketplace/connectors/craft-io)** — Manage your end-to-end product lifecycle - backlog, PRDs, customer feedback, roadmaps, and strategic OKRs - with Claude connected directly to your Craft.io data. · by Craft.io · added July 2026
+- **[ClickFunnels](https://claude.com/marketplace/connectors/clickfunnels)** — Connect Claude to ClickFunnels to view, create, and update your funnels, contacts, courses, and store data. · by ClickFunnels · added July 2026
+- **[Starburst](https://claude.com/marketplace/connectors/starburst)** — Securely retrieve data from your federated data sources · by Starburst Data · added February 2026
+- **[Abacum](https://claude.com/marketplace/connectors/abacum-ai)** — Your FP&A data, one question away · by Abacum · added July 2026
+- **[Adspirer Retail Media Ads](https://claude.com/marketplace/connectors/adspirer-retail-media-ads)** — Retail media agent for Amazon Ads and Walmart Connect — Sponsored Products, Sponsored Brands and Sponsored Display. Plans, launches, and optimizes your retail advertising campaigns with your approval · by Adspirer · added October 2026
+- **[Honeybadger](https://claude.com/marketplace/connectors/honeybadger)** — Investigate production errors, query logs, and manage dashboards and alarms from your AI assistant · by Honeybadger · added September 2026
+- **[Aleph](https://claude.com/marketplace/connectors/aleph)** — Ask, analyze, act on FP&A data · by Aleph · added August 2026
+- **[Opus Growth](https://claude.com/marketplace/connectors/opus-growth)** — Manage Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads by chatting with AI · by Opus Growth · added November 2026
+- **[Katana Cloud Inventory](https://claude.com/marketplace/connectors/katana-cloud-inventory)** — Run inventory, orders and production in Katana from Claude · by Katana Cloud Inventory · New · added December 2026
+- **[USAFacts Government Data Connector](https://claude.com/marketplace/connectors/usafacts-connector)** — Give Claude a better source for government data · by USAFacts · added August 2026
+- **[IDC Quanta](https://claude.com/marketplace/connectors/idc-quanta)** — IDC Quanta connects Claude to 60+ years of trusted and proprietary IDC research and data embedded into your answers, outputs and artefact, with every figure cited to the source. · by IDC Research, Inc. · added September 2026
+- **[viaNexus vAST](https://claude.com/marketplace/connectors/vianexus-vast)** — Power AI workflows with viaNexus: a financial data marketplace delivering prices, news, fundamentals, and global macro economic data directly from trusted provider partners. · by viaNexus
+- **[Zoho Analytics Cloud](https://claude.com/marketplace/connectors/zohoanalytics)** — Zoho Analytics MCP Server lets AI assistants query and analyze business data using natural language. · by Zoho Corporation · added September 2026
+- **[Richpanel AI](https://claude.com/marketplace/connectors/richpanel-ai)** — Run your Richpanel helpdesk and AI support agent from Claude. · by Richpanel Inc · added August 2026
+- **[NSDAP Archiv - DER SPIEGEL](https://claude.com/marketplace/connectors/nsdap-archiv-der-spiegel)** — Search for NSDAP party members · by DER SPIEGEL · added September 2026
+- **[Rippit](https://claude.com/marketplace/connectors/rippit)** — Load, store and run bulk AI analysis on large datasets, with every row read. · by rippit · added August 2026
+- **[GleanMark](https://claude.com/marketplace/connectors/gleanmark)** — Live USPTO trademark search, conflict screening, and TTAB and office-action research across 14M records. · by GleanMark · added September 2026
+- **[Flexport](https://claude.com/marketplace/connectors/flexport)** — Make global trade so easy that there will be more of it. · by Flexport Inc · added September 2026
+- **[Tango](https://claude.com/marketplace/connectors/tango)** — Search for US Government Contracting Data · by MakeGov Inc · added March 2026
+- **[Livestorm](https://claude.com/marketplace/connectors/livestorm)** — Manage and analyze your webinars from Claude · by Livestorm · added August 2026
+- **[Kpler](https://claude.com/marketplace/connectors/kpler)** — Explore Kpler's maritime and commodities intelligence · by Kpler · added May 2026
+- **[Black Diamond](https://claude.com/marketplace/connectors/black-diamond)** — Client, portfolio, and performance data for advisors · by SS&C Black Diamond · added September 2026
+- **[Monte Carlo](https://claude.com/marketplace/connectors/monte-carlo)** — Data & AI observability · by Monte Carlo · added May 2026
+- **[Speeda](https://claude.com/marketplace/connectors/speeda)** — Bring Speeda's trusted business intelligence into your AI apps and tools: standardized company financials, industry reports, expert insights, and startup data. · by Uzabase, Inc. · added June 2026
+- **[Unwrap](https://claude.com/marketplace/connectors/unwrap)** — Search and analyze customer feedback · by Unwrap AI · added June 2026
+- **[Orla](https://claude.com/marketplace/connectors/orla)** — Your books, open to Claude: accounts and balances, transactions, budgets, net worth, who owes whom. It records and sorts. It cannot move money. · by Digital Flow PTE Ltd. · added September 2026
+- **[MoSPI](https://claude.com/marketplace/connectors/mospi)** — India's official statistics via natural language · by Ministry of Statistics and Programme Implementation (MoSPI)… · added March 2026
+- **[Botify MCP](https://claude.com/marketplace/connectors/botify-mcp)** — AI search visibility, from insight to action · by Botify · added September 2026
+- **[Voluum](https://claude.com/marketplace/connectors/voluum)** — Manage and analyze your Voluum ad-tracking campaigns directly from Claude. · by Voluum · added July 2026
+- **[AthenaHQ](https://claude.com/marketplace/connectors/athenahq)** — Analyze and improve your brand's AI visibility with metrics, sources, competitor benchmarks, and content workflows in Claude. · by AthenaHQ · added June 2026
+- **[Conductor](https://claude.com/marketplace/connectors/conductor)** — Analyze your brand presence and sentiment in AI · by Conductor Inc. · added July 2026
+- **[DataHub](https://claude.com/marketplace/connectors/datahub)** — Connect AI agents to enterprise data & context · by Acryl Data, Inc. · added June 2026
+- **[ngrok](https://claude.com/marketplace/connectors/ngrok-mcp)** — Put your apps, APIs, agents and devices online securely: add login, block bad traffic, debug every request. · by ngrok · added November 2026
+- **[Dagster+ MCP](https://claude.com/marketplace/connectors/dagster-mcp)** — Investigate issues and take action in your Dagster+ deployment from Claude. · by Prefect · added September 2026
+- **[UserTesting](https://claude.com/marketplace/connectors/usertesting)** — Real customer insight in your AI workflow. · by UserTesting Inc · added August 2026
+- **[Bitsight](https://claude.com/marketplace/connectors/bitsight)** — Ask about security ratings, vendor risk, findings, alerts, and threat intelligence in plain language, using your existing Bitsight access. · by Bitsight · added October 2026
+- **[Wingify](https://claude.com/marketplace/connectors/wingify)** — Optimize digital experiences directly from Claude and supercharge your CRO workflow. · by Wingify Software Pvt. Ltd · added August 2026
+- **[Cube Software](https://claude.com/marketplace/connectors/cube-software)** — Bring trusted Cube financial context into Claude. Analyze performance, model scenarios, and move decisions into action, with your Cube permissions enforced on every request. · by Cube · added October 2026
+- **[Rystad Energy - Ask Data](https://claude.com/marketplace/connectors/rystad-energy-ask-data)** — Connect to Rystad Energy databases and extract data intelligence across all energy markets. · by Rystad Energy · added November 2026
+- **[Gainsight (Customer Communities)](https://claude.com/marketplace/connectors/gainsight-customer-communities)** — Ask your AI for the community insights you need · by Gainsight · added July 2026
+- **[Adobe CX Enterprise Coworker](https://claude.com/marketplace/connectors/adobe-marketing-agent)** — Drive CX Workflows · by Adobe Inc. · added April 2026
+- **[Chatbase](https://claude.com/marketplace/connectors/chatbase)** — Official MCP server for your AI customer support chatbot and help desk: work tickets, fix wrong answers, update knowledge, review conversations, leads and calls. · by Chatbase · added September 2026
+- **[CorralData](https://claude.com/marketplace/connectors/corraldata)** — Connect Claude to CorralData so it can query your data, build dashboards, and manage boards and data apps without leaving the conversation. · by CorralData · added July 2026
+- **[Adobe Customer Journey Analytics](https://claude.com/marketplace/connectors/adobe-cja)** — Run reports using your metrics, dimensions, and segments · by Adobe · added May 2026
+- **[Windmill HR](https://claude.com/marketplace/connectors/windmill-hr)** — Draft performance reviews, manage 1:1s, send pulses, and collect feedback in Windmill, without ever leaving Claude. · by Windmill · added August 2026
+- **[Terminal49](https://claude.com/marketplace/connectors/terminal49)** — Track ocean shipments and containers · by Terminal49, Inc. · added August 2026
+- **[Elastic Cloud Serverless](https://claude.com/marketplace/connectors/elastic-cloud-serverless)** — Search, Observe, and Protect your Elasticsearch Data · by Elastic · added September 2026
+- **[Civic IQ](https://claude.com/marketplace/connectors/civic-iq)** — Sales intelligence for selling to US state and local government: open RFPs, pre-RFP meeting signals, agency contacts and vendor spend. · by Civic IQ Inc. · added October 2026
+- **[Voyado Customer Engagement](https://claude.com/marketplace/connectors/voyado-customer-engagement)** — Access, analyze and build with your Voyado Customer Engagement data · by Voyado · added September 2026
+- **[LlamaParse](https://claude.com/marketplace/connectors/llamaparse)** — Turn your documents into agent-ready context for Claude · by LlamaIndex · added August 2026
+- **[Ask Analytics](https://claude.com/marketplace/connectors/ask-analytics)** — Search Rystad Energy's analytics library and bring the latest research, insights and data commentary into Claude. · by Rystad Energy · added November 2026
+- **[Keel](https://claude.com/marketplace/connectors/keel)** — Build & backtest Hyperliquid strategies · by Keel Software, Inc. · added September 2026
+- **[Visier](https://claude.com/marketplace/connectors/visier)** — Find people, productivity and business impact insights · by Visier · added November 2025
+- **[GIS Cloud](https://claude.com/marketplace/connectors/giscloud)** — Run your entire GIS workflow in plain language: maps, data, analysis, field apps, and reports · by GIS Cloud · added July 2026
+- **[AngelList](https://claude.com/marketplace/connectors/angellist)** — Turn your fund into something you can talk to. · by AngelList · added July 2026
+- **[Morning Consult](https://claude.com/marketplace/connectors/morning-consult)** — Global market intelligence: brands, economy & politics · by Morning Consult · added September 2026
+- **[Duvo](https://claude.com/marketplace/connectors/duvo-mcp)** — Create, monitor, and manage your Duvo automations · by Duvo · added July 2026
+- **[Twinkle Hub](https://claude.com/marketplace/connectors/twinkle-hub)** — Government and parliamentary open data from seven jurisdictions — legislation, court rulings, parliamentary records, procurement — in one queryable interface, with source and licence on every result. · by Twinkle AI · added October 2026
+- **[Wealth.com](https://claude.com/marketplace/connectors/wealth-com)** — Bring your clients' estate plans, tax returns, and documents into Claude — with instant snapshots, risk analysis, and advisor-ready summaries. · by Wealth.com · added August 2026
+- **[Carbon Arc](https://claude.com/marketplace/connectors/carbonarc)** — Data infrastructure for the AI economy · by Carbon Arc · added July 2026
+- **[Meko](https://claude.com/marketplace/connectors/meko)** — Shared context for agents that work and learn together. · by YugabyteDB · added August 2026
+- **[Finaloop](https://claude.com/marketplace/connectors/plus-margins)** — Your business financial brain. Talk to every number in your business, in real-time · by Finaloop, Inc.
+- **[atlasFindings](https://claude.com/marketplace/connectors/atlasfindings)** — Search, investigate, and act on Atlas data · by eSentire · added September 2026
+- **[Salesflare](https://claude.com/marketplace/connectors/salesflare)** — Manage and explore your CRM in Claude · by Salesflare · added July 2026
+- **[BlackRock Advisor Center](https://claude.com/marketplace/connectors/blackrock-advisor-center)** — BlackRock Advisor Center 360° skills for AC360 capability routing, guided benchmark selection, guided portfolio building, portfolio observations and opportunities, wealth projections, portfolio review, and capital gains and tax analysis using Advisor Center MCP tools. · from [blackrock/advisor-center-agent-skills](https://github.com/blackrock/advisor-center-agent-skills) · added August 2026
+- **[Macrobond Assist](https://claude.com/marketplace/connectors/macrobond-ai-datafeed-mcp)** — Spend your time on the analysis, not on finding the data · by Macrobond Financial AB · added August 2026
+- **[Oxford Economics](https://claude.com/marketplace/connectors/oxford-economics)** — Access Oxford Economics’ trusted economic analysis and data directly in Claude. · by Oxford Economics · added July 2026
+- **[Zoho Show](https://claude.com/marketplace/connectors/zoho-show)** — Create, edit and manage presentation decks · by Zoho · added July 2026
+- **[Haloo Trademark Clearance](https://claude.com/marketplace/connectors/haloo-trademark-clearance)** — Full trademark clearance search, direct in Claude. · by Haloo Inc · added June 2026
+- **[Jedify](https://claude.com/marketplace/connectors/jedify)** — Governed, live business context for you and your agents - so they reason and act on your organization’s trusted data, definitions, and knowledge. · by Jedify · added August 2026
+- **[Bloomberg Law](https://claude.com/marketplace/connectors/bloomberg-law)** — Legal intelligence powered by Bloomberg AI · by Bloomberg Industry Group · added July 2026
+- **[Clear Street](https://claude.com/marketplace/connectors/clearstreet)** — Research and Analyze Stocks and Options. · by Clear Street, LLC. · added July 2026
+- **[Phoenix by HG Insights](https://claude.com/marketplace/connectors/phoenix)** — AI-powered B2B data intelligence & analytics · by HG Insights · added May 2026
+- **[stub](https://claude.com/marketplace/connectors/stub)** — Super simple AI native accounting · by stub · added September 2026
+- **[Theysaid](https://claude.com/marketplace/connectors/theysaid)** — Run AI-powered usability tests on any live app, prototype, or design and get actionable insights, all from your chat · by Theysaid · added September 2026
+- **[Raindrop](https://claude.com/marketplace/connectors/raindrop-ai)** — Monitor your Agent · by Raindrop · added November 2026
+- **[Maven Bio](https://claude.com/marketplace/connectors/maven-bio)** — Biopharma catalysts, pipelines, trials, deals, and the citable primary sources behind them · by Maven Bio · added August 2026
+- **[LogMeIn Resolve](https://claude.com/marketplace/connectors/logmein-resolve)** — RMM and unified endpoint management (UEM) for IT teams and MSPs — manage devices, tickets, and alerts, start remote support, and connect Resolve with your other tools, right from Claude. · by GoTo Technologies USA, LLC · added October 2026
+- **[Hanover Park](https://claude.com/marketplace/connectors/hanover-park)** — Run your investment firm in real-time with access to portfolio, accounting, performance and LP data. · by Hanover Park · added June 2026
+- **[Collibra](https://claude.com/marketplace/connectors/collibra)** — Context and control for AI. · by Collibra, Inc. · added August 2026
+- **[Guardz](https://claude.com/marketplace/connectors/guardz)** — Prioritize client security risks, investigate incidents and prepare client updates with live Guardz data · by Guardz · added October 2026
+- **[Prefect](https://claude.com/marketplace/connectors/prefect)** — Inspect Prefect workflows · by Prefect Technologies · added August 2026
+- **[Meridian AI](https://claude.com/marketplace/connectors/meridian-ai)** — Query your deals, companies, documents, and more. · by Meridian AI · added June 2026
+- **[Yardi Matrix](https://claude.com/marketplace/connectors/yardi-matrix)** — Real estate market intelligence from Yardi Matrix · by Yardi Systems Inc · added June 2026
+- **[Jentic](https://claude.com/marketplace/connectors/jentic)** — Search 10,000+ APIs and get the one you need · by Jentic · added March 2026
+- **[Ravio](https://claude.com/marketplace/connectors/ravio-mcp)** — Compensation data you can trust, directly in Claude · by Ravio · added October 2026
+- **[Levels](https://claude.com/marketplace/connectors/levels)** — Use your Levels glucose, meals and lab data in Claude, and log from the chat. · by Levels · added October 2026
+- **[IP Author](https://claude.com/marketplace/connectors/ip-author)** — Patent search and analysis · by IP Author, Inc. · added August 2026
+- **[Dremio Cloud](https://claude.com/marketplace/connectors/dremio-cloud)** — Analyze and get insights from your lakehouse data · by Dremio, Inc · added February 2026
+- **[MuleSoft](https://claude.com/marketplace/connectors/mulesoft)** — Govern, manage, and observe your entire Agent ecosystem · by MuleSoft
+- **[Optilogic](https://claude.com/marketplace/connectors/optilogic)** — AI-driven supply chain design and decision intelligence · by Optilogic · added July 2026
+- **[Linkly](https://claude.com/marketplace/connectors/linkly)** — Create and manage short links, track click analytics, and automate URL management. · by Linkly · added August 2026
+- **[Euromonitor Passport](https://claude.com/marketplace/connectors/euromonitor-passport)** — Global market intelligence from Euromonitor Passport · by Euromonitor International · added September 2026
+- **[Cotality](https://claude.com/marketplace/connectors/cotality-mcp-server)** — Access Cotality’s property and location intelligence · by Cotality · added July 2026
+- **[Energy Aspects](https://claude.com/marketplace/connectors/energy-aspects)** — Access Energy Aspects' energy market research and data · by Energy Aspects · added August 2026
+- **[Sisense MCP](https://claude.com/marketplace/connectors/sisense-mcp)** — Ask your Sisense natural language questions, get visuals and insights · by Sisense Inc. · added August 2026
+- **[Maryland Community Compass](https://claude.com/marketplace/connectors/maryland-compass)** — Maryland's neighborhood development data platform. · by Maryland State Innovation Team, Office of Governor Wes Moore · added August 2026
+- **[Allium](https://claude.com/marketplace/connectors/allium)** — Query and analyze blockchain data with Allium · by Allium Labs · added October 2026
+- **[中央社新聞 CNA TAIWAN NEWS](https://claude.com/marketplace/connectors/cna-mcp)** — 把中央社可信新聞接進你的 AI｜Taiwan CNA news, sourced answers · by 中央通訊社 · added August 2026
+- **[D&B Finance Analytics](https://claude.com/marketplace/connectors/db-fa-mcp)** — Commercial credit decisioning and portfolio risk workflows for AI · by Dun & Bradstreet · added June 2026
+- **[Nimbus Land](https://claude.com/marketplace/connectors/nimbus-land)** — Deploy what you build in Claude to the web, then run it: hosting in Canada with logs, errors and builds. · by 102238904 Saskatchewan Inc. · added October 2026
+- **[Perspective AI](https://claude.com/marketplace/connectors/perspective-ai)** — An AI Concierge that turns forms into conversations · by Perspective AI · added June 2026
+- **[Yardi Deal Manager](https://claude.com/marketplace/connectors/yardi-deal-manager)** — Surface commercial leasing pipeline insights from Yardi Deal Manager · by Yardi · added August 2026
+- **[Horizon3 NodeZero](https://claude.com/marketplace/connectors/horizon3-nodezero)** — Run NodeZero pentests, analyze exploits & verify fixes · by Horizon3 · added October 2026
+- **[Archera](https://claude.com/marketplace/connectors/archera)** — Archera enables companies to understand and commit to the cloud on the best terms for their business · by Archera.ai · added July 2026
+- **[Zoho PageSense](https://claude.com/marketplace/connectors/zohopagesense)** — Zoho PageSense MCP Server lets AI assistants analyze and optimize website experiences using natural language. · by Zoho Corporation · added September 2026
+- **[BWG Global Research](https://claude.com/marketplace/connectors/bwg-global-research)** — Primary Research & Data. Actionable Intelligence. · by BWG Global · added October 2026
+- **[Validity Engage](https://claude.com/marketplace/connectors/validity-engage)** — Connects to Validity Engage to retrieve Inbox placement, Deliverability and Competitor Intelligence & Inspiration data · by Validity Inc. · added September 2026
+- **[Toffu](https://claude.com/marketplace/connectors/toffu)** — Your AI marketing teammate — pulls analytics and runs ad campaigns across Google, Meta, LinkedIn, and more. · by Toffu AI · added October 2026
+- **[DataGrail](https://claude.com/marketplace/connectors/datagrail)** — Secure, production-ready AI orchestration for privacy · by DataGrail, Inc. · added March 2026
+- **[The Economist - Graphs](https://claude.com/marketplace/connectors/the-economist-graphs)** — Polls, charts & insights · by The Economist · added September 2026
+- **[Adaption](https://claude.com/marketplace/connectors/adaption)** — Manage datasets and fine-tuning on Adaption: import, adapt, augment, translate and generate data, then launch and monitor training runs. · by Adaption Labs · added October 2026
+- **[Ninout](https://claude.com/marketplace/connectors/ninout)** — Design, publish, and analyze forms entirely in chat · by Ninout, Inc. · added July 2026
+- **[Synthflow](https://claude.com/marketplace/connectors/synthflow)** — Build and manage AI voice agents from chat · by Synthflow.ai · added July 2026
+- **[PaperOffice](https://claude.com/marketplace/connectors/paperoffice)** — Built for companies. Ready for AI agents. The headless DMS for Claude: search, read, extract, approve, send for signing and archive documents in your own account, with your permissions. · by PaperOffice · added September 2026
+- **[Savri](https://claude.com/marketplace/connectors/savri)** — Privacy-friendly web analytics, ask in plain English. · by Digisol AB
+- **[WisdomAI](https://claude.com/marketplace/connectors/wisdom)** — Trustworthy answers from your governed enterprise data · by WisdomAI · added August 2026
+- **[Coefficient SuperAgent](https://claude.com/marketplace/connectors/coefficient)** — The data agent built for everyone. Ask about your company's data and get answers the way your data team would give them, with the lineage to prove it. · by Coefficient · added October 2026
+- **[OpenLens](https://claude.com/marketplace/connectors/openlens)** — Track your brand's visibility across every major AI platform. · by Bread Technologies · added July 2026
+- **[Tines 3B](https://claude.com/marketplace/connectors/tines-3b)** — Create, test, and ship apps, agents, and automations on Tines 3B without leaving Claude. · by Tines · added October 2026
+- **[Draup for Sales](https://claude.com/marketplace/connectors/draup-for-sales)** — Account intelligence for B2B sellers: priorities, buyers, signals, tech stack, deals and hiring for any company, from Draup's proprietary data. · by Draup, Inc · added September 2026
+- **[CARTO](https://claude.com/marketplace/connectors/carto)** — The Agentic GIS Platform · by CARTO · added August 2026
+- **[MAIA](https://claude.com/marketplace/connectors/maia)** — The geospatial research engine: get answers from the physical world, built as map and table datasets. · by MAIA Analytics · added October 2026
+- **[Faraday](https://claude.com/marketplace/connectors/faraday)** — Get the context you need to engage your customers effectively · by Faraday, Inc. · added August 2026
+- **[Spara](https://claude.com/marketplace/connectors/spara)** — Build the agents that run your GTM. · by Spara, Inc. · added September 2026
+- **[Clarivate IPOne CompuMark Trademarks](https://claude.com/marketplace/connectors/clarivate-compumark)** — Trusted Trademark Intelligence from Clarivate CompuMark · by Clarivate · added June 2026
+- **[Monk](https://claude.com/marketplace/connectors/monk)** — MCP Server for interacting with Monk Finance Platform · by Monk · added June 2026
+- **[SuperBooks](https://claude.com/marketplace/connectors/superbooks)** — Financial OS for small businesses · by Devino Solutions · added September 2026
+- **[Plotly Cloud](https://claude.com/marketplace/connectors/plotly-cloud)** — Build and deploy Plotly Dash apps to Plotly Cloud from a conversation with Claude. · by Plotly · added August 2026
+- **[Revealed](https://claude.com/marketplace/connectors/revealed)** — Always-on sales intelligence for healthcare · by Assure AI, Inc (dba Revealed) · added July 2026
+- **[august](https://claude.com/marketplace/connectors/august-digital-twins)** — Understand your users with august Digital Twins · by Fermat Commerce · added June 2026
+- **[Morningstar Credit Analytics](https://claude.com/marketplace/connectors/morningstar-credit-analytics)** — Structured credit insights and analytics · by Morningstar Credit Analytics · added June 2026
+- **[Unstructured Transform](https://claude.com/marketplace/connectors/unstructured-transform)** — Turn any document into AI-ready structured data · by Unstructured · added July 2026
+- **[DrugBank](https://claude.com/marketplace/connectors/drugbank)** — Decision-ready biopharma intelligence for drug, target, and pipeline evaluation. · by DrugBank · added October 2026
+- **[Polywhaler](https://claude.com/marketplace/connectors/polywhaler)** — Whale trades, trade scores and Smart Money rankings for Polymarket and Kalshi, so Claude can research prediction market flow for you. · by Polywhaler · added November 2026
+- **[CloudBees Unify MCP Server](https://claude.com/marketplace/connectors/cloudbees-unify-mcp-server)** — Connect AI agents to CloudBees Unify: feature flags, CI/CD, release orchestration, and security · by CloudBees · added September 2026
+- **[JupiterOne](https://claude.com/marketplace/connectors/jupiterone)** — Ask questions about your JupiterOne agentic security and it asset graph and manage alerts, rules, and dashboards — in natural language. · by JupiterOne · added June 2026
+- **[Reco](https://claude.com/marketplace/connectors/reco)** — SaaS & AI security context for AI-native investigations · by Reco · added August 2026
+- **[LeanData MCP](https://claude.com/marketplace/connectors/leandata-mcp)** — Connect Claude to LeanData to administer pools, manage meetings, and audit routing. · by LeanData · added August 2026
+- **[Informatica Catalog Discovery](https://claude.com/marketplace/connectors/informatica-catalog-discovery)** — The Catalog Discovery MCP server allows your AI agents to discover and explore enterprise data assets in Cloud Data Governance and Catalog · by Informatica · added September 2026
+- **[Cora](https://claude.com/marketplace/connectors/cora)** — Query all your customer data. Prep for every meeting. Run agents that do the work. · by Cora AI, Inc · added August 2026
+- **[agri-mcp.tcit.cl](https://claude.com/marketplace/connectors/agri-mcp-tcit-cl)** — Manage farm operations in AGRI: labor tasks, harvest, irrigation, inventory, purchasing and cost reports. · by AGRI SpA · added September 2026
+- **[PointOne](https://claude.com/marketplace/connectors/pointone)** — Timekeeping and firm intelligence · by PointOne Technologies Inc. · added August 2026
+- **[Jedox](https://claude.com/marketplace/connectors/jedox)** — Adaptable AI-driven FP&A and performance management software · by Jedox · added August 2026
+- **[ADITUS Evo](https://claude.com/marketplace/connectors/aditus-evo)** — ADITUS Evo translates the complexity of modern events into clear insights and makes data-driven decisions easier than ever. · by ADITUS GmbH · added July 2026
+- **[Prophecy DataGPT](https://claude.com/marketplace/connectors/datagpt-prophecy)** — Governed data work for business teams, right in Claude · by Prophecy · added October 2026
+- **[Millentic](https://claude.com/marketplace/connectors/millentic)** — Query your business data and build dashboards, automations and internal apps. · by Millentic · added October 2026
+- **[Invezgo](https://claude.com/marketplace/connectors/invezgo)** — Indonesian stock market data (IDX/BEI): prices, broker summary, foreign flow, shareholders, financials, and screener, plus your Invezgo portfolio and watchlist. · by Invezgo · added November 2026
+- **[Orion by Gravity](https://claude.com/marketplace/connectors/orion)** — Get insights from your autonomous AI analyst · by Gravity · added April 2026
+- **[Addepar MCP](https://claude.com/marketplace/connectors/addepar)** — Bring Addepar portfolio intelligence into Claude · by Addepar · added August 2026
+- **[Trussi AI](https://claude.com/marketplace/connectors/trussi-ai)** — Bring your Trussi roofing CRM into Claude - find projects and customers, track pipeline and schedules, pull dashboards and reports, and log updates without leaving the chat. · by Trussi AI · added June 2026
+- **[Motley AI](https://claude.com/marketplace/connectors/motley-ai)** — Query your business data through a semantic layer of shared metric definitions, and build dashboards, reports, and automations from live data. · by Motley Stories AG · added November 2026
+- **[Type](https://claude.com/marketplace/connectors/type)** — Bring your team's context, tools, and work to Claude · by Type · added September 2026
+- **[Eulerian Marketing Platform](https://claude.com/marketplace/connectors/eulerian-marketing-platform)** — Ask Claude about your Eulerian data — analytics, multi-touch attribution, audience segments, and campaign activation — in plain English. · by Eulerian Technologies · added September 2026
+- **[Nevis](https://claude.com/marketplace/connectors/nevis)** — The AI platform for wealth management · by Nevis Inc. · added October 2026
+- **[Clear Street Studio](https://claude.com/marketplace/connectors/clear-street-studio)** — Query your Clear Street Studio portfolio in Claude: holdings, positions, orders, trades, and P&L and more. · by Clear Street Technologies LLC · added November 2026
+- **[Merchkit](https://claude.com/marketplace/connectors/merchkit)** — AI-Native Product Catalog (PIM / PXM / Product Feed / Agentic Commerce Optimization) · by Merchkit · added September 2026
+- **[Community Funding NZ](https://claude.com/marketplace/connectors/community-funding-nz)** — Search 380+ New Zealand community grant funders, with deadlines, priorities and application questions, so your AI can find funders and draft applications. · by All Too Human · added October 2026
+- **[Subtext](https://claude.com/marketplace/connectors/subtext)** — Session replay, built for agents. Give Claude a session link and it investigates the real production session—DOM, screenshots, console, network—to find the root cause. · by Fullstory · added July 2026
+- **[Kolena](https://claude.com/marketplace/connectors/kolena)** — Codify document workflows. Run them on everything. Act on what they find · by Kolena · added October 2026
+- **[Remesh](https://claude.com/marketplace/connectors/remesh)** — Research conversations with real people at scale. Design studies, recruit audiences, launch conversations, and explore results without leaving your workflow. · by Remesh Inc · added July 2026
+- **[Lifesight](https://claude.com/marketplace/connectors/lifesight)** — Lifesight is an agentic marketing measurement platform that combines MMM and Causal Attribution to measure incremental ROI, forecast outcomes and optimize budgets. · by Lifesight LLC · added October 2026
+- **[Fulfil](https://claude.com/marketplace/connectors/fulfil)** — Ask questions and get work done in Fulfil, the ERP for growing e-commerce brands: orders, inventory, fulfillment, EDI and accounting. · by Fulfil · added August 2026
+- **[Enrichley](https://claude.com/marketplace/connectors/enrichley)** — Find, enrich, and validate B2B leads inside Claude: People Search, Company Lookalike, Email Finder, and Email Validation. · by Enrichley · added August 2026
+- **[Alpic](https://claude.com/marketplace/connectors/alpic)** — Manage your MCP Servers and MCP Apps hosted on Alpic · by Alpic · added June 2026
+- **[Strand AI](https://claude.com/marketplace/connectors/strand-ai)** — Predict spatial proteomics from H&E histology slides · by Strand AI · added August 2026
+- **[Origin](https://claude.com/marketplace/connectors/origin)** — See what AI agents are doing across your endpoint fleet · by Origin · added June 2026
+- **[WebMCP Evaluator](https://claude.com/marketplace/connectors/webmcp-evaluator)** — Get an actionable, detailed review and build plan for making any public page ready for AI agents, based on your content, not generalized advice. · by John Williams at Sun Business Group · added September 2026
+- **[Subtotal: For Brands](https://claude.com/marketplace/connectors/subtotal)** — Ask questions about the verified retail purchases your customers share with your brand, and manage which retailers appear in Subtotal Link. · by Subtotal · added October 2026
+- **[Informatica Data Exploration](https://claude.com/marketplace/connectors/informatica-data-exploration)** — Domain-agent MCP for data exploration and MDM entity discovery in IDMC. Exposes the Claire discovery agent's skills for exploring dataset content and mastered entities · by Informatica · added September 2026
+- **[RainFocus](https://claude.com/marketplace/connectors/rainfocus)** — Manage attendees, sessions, exhibitors, and meetings for your RainFocus-powered events — all from Claude. · by RainFocus · added August 2026
+- **[Ex Parte](https://claude.com/marketplace/connectors/ex-parte)** — For Ex Parte Enterprise users: research U.S. patent litigation, explore legal profiles, and read existing reports and available source documents in Claude. · by ExParte Inc · added October 2026
+- **[Medidata](https://claude.com/marketplace/connectors/medidata)** — Clinical trial software and site ranking tools · by Medidata Solutions · added January 2026
+- **[J.P. Morgan Asset Management (55ip)](https://claude.com/marketplace/connectors/j-p-morgan-asset-management-55ip)** — Develop and analyze personalized, tax-aware portfolio transition scenarios · by J.P. Morgan Asset Management (55ip) · added October 2026
+- **[Pinelabs one](https://claude.com/marketplace/connectors/pinelabs-one)** — View transactions, settlements, stores, POS support, and PineAI workflows from your Pine Labs One merchant account. · by PineLabs · added September 2026
+- **[InfiniteWatch MCP](https://claude.com/marketplace/connectors/infinitewatch-mcp)** — Analyze customer interactions, identify trends, and uncover operational risks with InfiniteWatch in Claude · by InfiniteWatch · added September 2026
+- **[Cafeteria](https://claude.com/marketplace/connectors/cafeteria)** — Ask what young consumers think: brand mentions, demographics and real responses from Cafeteria's Gen Next research, scoped to your organization's data. · by Cafeteria, Inc. · added October 2026
+- **[Ontora](https://claude.com/marketplace/connectors/ontora)** — Understand how your company works, uncover bottlenecks, and improve processes with knowledge from your team. · by Ontora Inc. · added November 2026
+- **[Productised](https://claude.com/marketplace/connectors/productised)** — AI-Powered Inbound for Claude · by Productised · added June 2026
+- **[Find Your Great](https://claude.com/marketplace/connectors/find-your-great)** — Understand your work impact — ask about what you actually did, decided, and changed. · by Find Your Great · added September 2026
+- **[Dragonboat](https://claude.com/marketplace/connectors/dragonboat)** — Give Claude headless access to Dragonboat's live operating context to create, update, and analyze all aspects of the operating model: strategy, insights, investment, product, roadmap, execution. · by Dragonboat · added July 2026
+- **[OpenText SDP](https://claude.com/marketplace/connectors/opentext-sdp)** — Connect AI assistants to OpenText delivery products to securely search, create, and update work items and delivery data. · by OpenText · added October 2026
+- **[AdvisorWorld Reference Data](https://claude.com/marketplace/connectors/advisorworld-reference-data)** — Compare sourced U.S. state tax reference data · by AdvisorWorld.com · added September 2026
+- **[Mojo — Pocket Capture](https://claude.com/marketplace/connectors/pocket-capture)** — Talk to your leads, funnel, and capture setup · by Mojo Systems LLC · added July 2026
+- **[Rockhopper](https://claude.com/marketplace/connectors/rockhopper)** — The audit trail and governance layer for every file your team and your AI touch. · by Rockhopper Inc. · added July 2026
+- **[Lukka Prediction Markets Data MCP](https://claude.com/marketplace/connectors/lukka-predmar)** — Prediction market intelligence across several venues, including Kalshi and Polymarket: market discovery, classification, pricing, open interest and volume. · by Lukka Inc · added July 2026
+- **[Substrate Claim Status](https://claude.com/marketplace/connectors/substrate-claim-status)** — Check healthcare claim status in Claude · by Substrate AI · added September 2026
+- **[Revalidata Contracts](https://claude.com/marketplace/connectors/prism-mcp)** — Revalidata – Contract Deadline Reader · by Built AI, Inc. · added September 2026
+- **[Aura](https://claude.com/marketplace/connectors/aura)** — Company intelligence & workforce analytics · by Aura Intelligence · added November 2025
+- **[Motherboard](https://claude.com/marketplace/connectors/motherboard)** — Read your company's service tickets, equipment records, SOPs and service manuals in Claude, with your existing Motherboard permissions. · by Motherboard Labs · added October 2026
+- **[Akil — New York City](https://claude.com/marketplace/connectors/akil-nyc)** — Connect for free to explore NYC public records, with source references, context, and coverage limits. · by Akil Ventures, Inc. · added September 2026
+- **[Blackbaud](https://claude.com/marketplace/connectors/blackbaud)** — Search, explore, and query Blackbaud data · by Blackbaud · added January 2026
+- **[Salesforce - Beta](https://claude.com/marketplace/connectors/salesforce-headless-360)** — Sell, serve, and operate at scale with Salesforce. · by Salesforce · added August 2026
